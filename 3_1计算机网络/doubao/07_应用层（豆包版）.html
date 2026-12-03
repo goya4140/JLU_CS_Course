@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>应用层 · 豆包版</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23173b5e'/><path d='M28 30h44v14H28z M28 52h44v14H28z M28 74h28v12H28z' fill='%23e8743b'/></svg>">
+<title>应用层 · 计算机网络初学者精讲</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23173b5e'/><path d='M20 50h60M65 35l15 15-15 15' stroke='%23e8743b' stroke-width='9' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
 <style>
 :root{
   --ink:#173b5e; --ink2:#2f5b83; --org:#e8743b; --org2:#f3a06f;
   --blue-bg:#eef4f9; --org-bg:#fdf1e8; --line:#d8e2ec; --gray:#5f7185;
-  --paper:#ffffff; --soft:#f6f9fc; --green:#2e7d5b; --red:#c0392b;
+  --paper:#ffffff; --soft:#f6f9fc; --red:#c0392b;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -17,31 +17,30 @@ body{font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:#23
 h1,h2,h3,h4{font-family:Georgia,"Songti SC","SimSun",serif;color:var(--ink);line-height:1.35}
 a{color:var(--ink2);text-decoration:none}
 .layout{display:flex;min-height:100vh}
-.side{width:238px;background:var(--ink);color:#cfe0f0;padding:26px 0;position:fixed;top:0;bottom:0;left:0;overflow-y:auto;z-index:40}
+.side{width:248px;background:var(--ink);color:#cfe0f0;padding:26px 0;position:fixed;top:0;bottom:0;left:0;overflow-y:auto;z-index:40}
 .side .brand{padding:0 22px 18px;border-bottom:1px solid rgba(255,255,255,.14);margin-bottom:14px}
 .side .brand b{display:block;color:#fff;font-size:17px;font-family:Georgia,serif}
-.side .brand span{font-size:12px;color:var(--org2);letter-spacing:1px}
-.side a{display:block;color:#c4d6e8;padding:9px 22px;font-size:13.5px;border-left:3px solid transparent}
+.side .brand span{display:block;font-size:12px;color:var(--org2);letter-spacing:1px}
+.side a{display:block;color:#c4d6e8;padding:10px 22px;font-size:13.5px;border-left:3px solid transparent}
 .side a:hover{background:rgba(255,255,255,.08);color:#fff;border-left-color:var(--org)}
-.side .grp{padding:14px 22px 5px;font-size:11px;color:#7fa3c4;letter-spacing:2px}
-.main{margin-left:238px;flex:1;min-width:0}
-.wrap{max-width:900px;margin:0 auto;padding:0 34px}
+.main{margin-left:248px;flex:1;min-width:0}
+.wrap{max-width:920px;margin:0 auto;padding:0 34px}
 .hero{background:linear-gradient(135deg,#173b5e 0%,#24557e 60%,#2f6896 100%);color:#eaf1f8;padding:58px 0 50px;margin-bottom:38px;position:relative;overflow:hidden}
 .hero::after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border:2px solid rgba(232,116,59,.35);border-radius:50%}
 .hero::before{content:"";position:absolute;right:30px;bottom:-90px;width:180px;height:180px;border:2px solid rgba(255,255,255,.12);border-radius:50%}
 .hero .kicker{font-size:12px;letter-spacing:3px;color:var(--org2);margin-bottom:14px;position:relative}
-.hero h1{color:#fff;font-size:34px;margin-bottom:16px;position:relative}
-.hero p{max-width:640px;color:#cfe0f0;font-size:15px;position:relative}
+.hero h1{color:#fff;font-size:33px;margin-bottom:16px;position:relative}
+.hero p{max-width:680px;color:#cfe0f0;font-size:15px;position:relative}
 section{margin-bottom:46px;scroll-margin-top:20px}
-.modtag{display:flex;align-items:center;gap:9px;background:var(--org);color:#fff;font-size:12px;font-weight:700;padding:7px 16px;border-radius:4px;letter-spacing:1px;margin-bottom:14px;width:100%}
+.modtag{display:flex;align-items:center;gap:9px;background:var(--org);color:#fff;font-size:12.5px;font-weight:700;padding:8px 16px;border-radius:4px;letter-spacing:1px;margin-bottom:14px}
 .modtag em{font-style:normal;background:rgba(255,255,255,.25);border-radius:2px;padding:0 7px;font-family:Georgia,serif}
-h2{font-size:26px;margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid var(--line)}
+h2{font-size:25px;margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid var(--line)}
 h3{font-size:19.5px;margin:26px 0 10px;color:var(--ink)}
 h4{font-size:16px;margin:18px 0 7px;color:var(--ink2)}
 p{margin-bottom:12px}
+strong{color:var(--ink)}
 ul,ol{margin:8px 0 14px 22px}
 li{margin-bottom:6px}
-strong{color:var(--ink)}
 .card{background:var(--soft);border:1px solid var(--line);border-radius:9px;padding:18px 20px;margin:16px 0}
 .story{background:var(--org-bg);border-left:4px solid var(--org);border-radius:0 8px 8px 0;padding:16px 20px;margin:16px 0}
 .story .t{font-weight:700;color:var(--org);margin-bottom:5px;font-size:14px}
@@ -59,468 +58,429 @@ strong{color:var(--ink)}
 .fseg.h{background:var(--blue-bg)}.fseg.h .b{color:var(--ink)}
 .fseg.p{background:#fff}.fseg.p .b{color:#333}
 .fseg.t{background:var(--org-bg)}.fseg.t .b{color:var(--org)}
-.tabs{margin:16px 0}
-.tabbtns{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:0}
-.tabbtn{padding:9px 18px;background:var(--blue-bg);border:1px solid var(--line);border-bottom:none;border-radius:8px 8px 0 0;cursor:pointer;font-size:13.5px;color:var(--ink2);font-family:inherit}
-.tabbtn.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-.tabpanel{display:none;border:1px solid var(--line);border-radius:0 8px 8px 8px;padding:18px 20px;background:#fff}
-.tabpanel.on{display:block}
-details{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:12px 18px;margin:12px 0}
-summary{cursor:pointer;font-weight:700;color:var(--ink2)}
-details[open] summary{margin-bottom:9px}
-.stepper{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px;margin:16px 0}
-.stepbar{display:flex;gap:8px;align-items:center;margin-bottom:15px;flex-wrap:wrap}
-.stepdot{width:28px;height:28px;border-radius:50%;background:var(--line);color:var(--gray);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;font-family:Georgia,serif}
-.stepdot.on{background:var(--org);color:#fff}
-.stepline{flex:1;height:2px;background:var(--line);min-width:14px}
-.stepbody{min-height:92px;background:var(--soft);border-radius:8px;padding:15px 18px;margin-bottom:14px}
-.stepbody .st{font-weight:700;color:var(--ink);margin-bottom:5px}
-.stepbtns{display:flex;gap:10px}
-.btn{padding:8px 20px;background:var(--ink);color:#fff;border:none;border-radius:6px;cursor:pointer;font-family:inherit;font-size:13.5px}
-.btn.o{background:var(--org)}
-.btn.ghost{background:#fff;color:var(--ink2);border:1px solid var(--line)}
-.btn:disabled{opacity:.45;cursor:default}
-.bits{font-family:Consolas,"Courier New",monospace;font-size:13px;letter-spacing:1px;background:var(--blue-bg);padding:10px 14px;border-radius:6px;overflow-x:auto;margin:8px 0}
-.bits .ins{color:var(--org);font-weight:700}
-.bits .flag{color:var(--red);font-weight:700}
-.formula{background:var(--blue-bg);border-radius:7px;padding:12px 18px;font-family:Georgia,serif;text-align:center;margin:12px 0;color:var(--ink)}
-.pill{display:inline-block;background:var(--blue-bg);color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:2px 12px;font-size:12.5px;margin:2px 3px}
-.pill.o{background:var(--org-bg);color:var(--org);border-color:#f0cdb4}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:16px 0}
+.vcard{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px;border-top:3px solid var(--org);box-shadow:0 1px 3px rgba(23,59,94,.06)}
+.vcard .vc-t{font-weight:700;color:var(--ink);font-size:14.5px;margin-bottom:5px;font-family:Georgia,serif}
+.vcard .vc-d{font-size:13px;color:#42586e;line-height:1.7}
+.flow{display:flex;align-items:stretch;margin:18px 0;flex-wrap:wrap;gap:10px 0}
+.flow-item{display:flex;align-items:center;flex:1;min-width:160px}
+.flow-item .fi-no{flex:none;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-family:Georgia,serif;margin-right:10px}
+.flow-item .fi-t{font-weight:700;color:var(--ink);font-size:14px}
+.flow-item .fi-d{font-size:12.5px;color:#5f7185;line-height:1.6}
+.flow-item:not(:last-child)::after{content:"";width:0;height:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-left:9px solid var(--org);margin:0 9px;flex:none;align-self:center}
+.vflow{margin:16px 0;border-left:2px solid var(--line)}
+.vflow-item{display:flex;gap:12px;padding:0 0 18px 18px}
+.vflow-item:last-child{padding-bottom:2px}
+.vflow-item .vfi-no{flex:none;width:30px;height:30px;border-radius:50%;background:var(--org);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-family:Georgia,serif}
+.vflow-item .vfi-t{font-weight:700;color:var(--ink);font-size:14px}
+.vflow-item .vfi-d{font-size:13px;color:#42586e;line-height:1.7}
+.tree{margin:16px 0;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.tree-root{display:inline-block;background:var(--ink);color:#fff;font-weight:700;padding:7px 18px;border-radius:8px;margin-bottom:16px;font-family:Georgia,serif}
+.tree-branch{margin:0 0 12px 14px;border-left:2px solid var(--org2);padding-left:16px}
+.tree-bt{font-weight:700;color:var(--org);font-size:13.5px;margin-bottom:7px}
+.tree-leaves{display:flex;flex-wrap:wrap;gap:8px}
+.tree-leaf{background:#fff;border:1px solid var(--line);border-radius:20px;padding:4px 14px;font-size:12.5px;color:#33475b}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.vs-col{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.vs-h{padding:11px 16px;font-weight:700;color:#fff;font-size:14px;font-family:Georgia,serif}
+.vs-col.l .vs-h{background:var(--ink2)}
+.vs-col.r .vs-h{background:var(--org)}
+.vs-col ul{margin:0;padding:14px 16px 14px 32px}
+.vs-col li{font-size:13px;margin-bottom:7px}
+.timeline{margin:16px 0;border-left:2px solid var(--line)}
+.tl-item{display:flex;gap:14px;padding:0 0 16px 18px;position:relative}
+.tl-item:last-child{padding-bottom:2px}
+.tl-item::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--org)}
+.tl-time{flex:none;min-width:62px;font-weight:700;color:var(--org);font-family:Georgia,serif;font-size:13.5px;padding-top:1px}
+.tl-ev{font-size:13.5px;color:#33475b;line-height:1.7}
+.fbox{background:var(--blue-bg);border:1px solid var(--line);border-left:4px solid var(--ink2);border-radius:8px;padding:14px 18px;margin:14px 0;font-family:Georgia,serif;color:var(--ink);font-size:14.5px;text-align:center}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin:14px 0}
+.kv-row{display:flex;gap:10px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 14px}
+.kv-k{flex:none;font-weight:700;color:var(--org);font-size:13px;min-width:72px}
+.kv-v{font-size:13px;color:#33475b;line-height:1.6}
 footer{border-top:2px solid var(--line);padding:26px 0 40px;color:var(--gray);font-size:12.5px}
 .topbtn{position:fixed;right:26px;bottom:26px;width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;border:none;cursor:pointer;font-size:18px;display:none;z-index:50}
 .menu-toggle{display:none}
+.search-box{padding:14px 18px 8px;position:relative}
+.search-box .sicon{position:absolute;left:29px;top:24px;width:15px;height:15px;stroke:#9fb8d0;pointer-events:none}
+.search-box input{width:100%;padding:9px 12px 9px 33px;border:1px solid rgba(255,255,255,.25);border-radius:7px;background:rgba(255,255,255,.12);color:#fff;font-size:13px;font-family:inherit}
+.search-box input::placeholder{color:#9fb8d0}
+.search-box input:focus{outline:none;background:rgba(255,255,255,.2);border-color:var(--org)}
+#searchOverlay{position:fixed;inset:0;z-index:100;display:none}
+#searchOverlay.open{display:block}
+.sr-mask{position:absolute;inset:0;background:rgba(23,59,94,.38)}
+.sr-panel{position:relative;background:#fff;border-radius:12px;max-width:620px;margin:8vh auto 0;box-shadow:0 18px 50px rgba(23,59,94,.32);overflow:hidden;max-height:78vh;display:flex;flex-direction:column}
+.sr-head{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--gray)}
+.sr-x{background:none;border:none;color:var(--gray);font-size:20px;cursor:pointer;line-height:1;padding:0 4px}
+.sr-results{overflow-y:auto;padding:8px 10px}
+.sr-item{display:block;width:100%;text-align:left;background:none;border:none;border-radius:8px;padding:10px 13px;cursor:pointer;font-family:inherit}
+.sr-item:hover,.sr-item:focus{background:var(--blue-bg);outline:none}
+.sr-ctx{font-size:11.5px;color:var(--org);font-weight:700;margin-bottom:3px}
+.sr-text{font-size:13.5px;color:#33475b;line-height:1.6}
+.sr-empty{padding:34px 20px;text-align:center;color:var(--gray);font-size:14px}
+mark{background:#fcd9b8;color:var(--ink);border-radius:2px;padding:0 2px}
+.search-hit{animation:srflash 2.2s ease}
+@keyframes srflash{0%,55%{background:#ffe2b8}100%{background:transparent}}
 @media(max-width:900px){
-  .side{transform:translateX(-100%);transition:transform .25s;width:260px}
+  .side{transform:translateX(-100%);transition:transform .25s;width:262px}
   .side.open{transform:translateX(0)}
   .main{margin-left:0}
-  .menu-toggle{display:flex;position:fixed;top:14px;left:14px;z-index:60;background:var(--ink);color:#fff;border:none;width:44px;height:44px;border-radius:8px;align-items:center;justify-content:center;font-size:20px}
+  .menu-toggle{display:flex;position:fixed;top:14px;left:14px;z-index:60;background:var(--ink);color:#fff;border:none;width:44px;height:44px;border-radius:8px;align-items:center;justify-content:center}
   .hero{padding:66px 0 38px}
-  .wrap{padding:0 18px}
-  .hero h1{font-size:26px}
+  .wrap{padding:0 16px}
+  .hero h1{font-size:25px}
   .fseg{min-width:90px}
+  .sr-panel{margin:5vh 12px 0;max-width:none}
+  .vs{grid-template-columns:1fr}
+  .flow-item:not(:last-child)::after{display:none}
+  .flow-item{min-width:100%}
 }
 </style>
 </head>
 <body>
 <button class="menu-toggle" onclick="document.querySelector('.side').classList.toggle('open')" aria-label="打开目录"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<div id="searchOverlay">
+  <div class="sr-mask"></div>
+  <div class="sr-panel" role="dialog" aria-label="搜索结果">
+    <div class="sr-head"><span id="srCount"></span><button class="sr-x" id="srClose" aria-label="关闭搜索">×</button></div>
+    <div class="sr-results" id="srResults"></div>
+  </div>
+</div>
 <div class="layout">
 <nav class="side">
-  <div class="brand"><b>应用层</b><span>豆包版 · 初学者精讲</span></div>
-  <div class="grp">启程</div>
-  <a href="#start">应用程序怎么对话</a>
-  <div class="grp">七个模块</div>
-  <a href="#m1">一 · DNS 域名系统</a>
-  <a href="#m2">二 · 电子邮件</a>
-  <a href="#m3">三 · 文件传输 FTP/TFTP</a>
-  <a href="#m4">四 · WWW 与 HTTP</a>
-  <a href="#m5">五 · 流媒体应用</a>
-  <a href="#m6">六 · CDN 与 P2P</a>
-  <a href="#endmap">知识地图回顾</a>
+<div class="brand"><b>应用层</b><span>豆包版 · 初学者精讲</span></div>
+<div class="search-box">
+<svg class="sicon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+<input id="searchInput" type="search" placeholder="搜索关键词" autocomplete="off">
+</div>
+<a href="#start">启程 · 本章导览</a>
+<a href="#m1">一 · 概述与通信方式</a>
+<a href="#m2">二 · 服务器工作方式</a>
+<a href="#m3">三 · DNS 与域名空间</a>
+<a href="#m4">四 · 域名服务器与解析</a>
+<a href="#m5">五 · DNS 报文与安全</a>
+<a href="#m6">六 · 邮件系统与 SMTP</a>
+<a href="#m7">七 · 邮件读取与 MIME</a>
+<a href="#m8">八 · FTP 与 TFTP</a>
+<a href="#m9">九 · Web 与 URL</a>
+<a href="#m10">十 · Web 安全与 HTTP</a>
+<a href="#m11">十一 · 流媒体基础</a>
+<a href="#m12">十二 · 流媒体协议</a>
+<a href="#m13">十三 · CDN 与 P2P</a>
+<a href="#endmap">知识地图回顾</a>
 </nav>
 <div class="main">
 <header class="hero">
   <div class="wrap">
     <div class="kicker">CHAPTER 7 · APPLICATION LAYER</div>
-    <h1>应用层：真正为你所用的<br>那些网络服务，都长在这一层</h1>
-    <p>前面几层都是"铺路"，到了应用层才是你每天真正在用的东西——上网查域名、收发邮件、浏览网页、下载文件、看视频。这一层不再讲底层怎么传比特，而是规定"两个应用进程之间该按什么规矩对话"。这一版我们把 DNS、邮件、HTTP、FTP、流媒体、CDN/P2P 一条线串起来，看每种服务到底在解决什么问题。</p>
+    <h1>应用层：网页、邮件、视频，<br>你每天用的东西是怎么跑起来的</h1>
+    <p>这一层回到我们最熟悉的应用。先看应用进程之间的三种通信方式 C/S、B/S、P2P，以及服务器的循环和并发工作方式；再学习 DNS 如何把好记的域名翻译成 IP，理解层次域名、四类服务器、递归迭代和 DNS 报文；然后看电子邮件系统和 SMTP、POP3、IMAP、MIME，用 FTP、TFTP 在不同系统间传文件；接着重点学习 Web：URL、HTML、CSS、HTTP 方法和状态码、Cookie、代理服务器；再进入边下边播的流媒体，认识 I/P/B 帧、RTSP、RTP、WebRTC 和 DASH 自适应；最后了解 CDN 内容分发和 P2P、BitTorrent、DHT。学完你就能讲清楚：一个网址是怎么一步步变成眼前的网页的。</p>
   </div>
 </header>
 <div class="wrap">
-
-<!-- ===== 启程 ===== -->
 <section id="start">
-  <h2>先建立整体印象：应用程序怎么对话</h2>
-  <p>在 TCP/IP 分层模型里，应用层在传输层之上，是最高层——再往上就是某个具体应用了。它要做的事很朴素：规定不同主机上的应用进程通信时该遵循的协议和约定。那两个进程到底怎么分工？课件给出三种模式。</p>
-  <div class="frame">
-    <div class="fseg h"><span class="b">C/S 客户/服务器</span><span class="s">主从式，服务器一直等着服务</span></div>
-    <div class="fseg h"><span class="b">B/S 浏览器/服务器</span><span class="s">C/S 的特例，客户端就是浏览器</span></div>
-    <div class="fseg h"><span class="b">P2P 对等</span><span class="s">每个节点既服务别人，也请求服务</span></div>
-  </div>
-  <h3>C/S：服务与被服务的关系</h3>
-  <p>C/S 是主从架构：<strong>服务器是"主"，一直运行着、被动等待请求；客户是"从"，主动发起请求</strong>。客户必须知道服务器的 IP 地址才能发请求；服务器却不需要事先知道客户在哪，谁来都接。服务器以多进程方式同时服务多个客户，是个可缩放的架构。传统的文件传输、电子邮件、远程登录大多基于 C/S。</p>
-  <h3>B/S：把客户端换成浏览器</h3>
-  <p>B/S 就是 C/S 的特例——客户端软件换成了浏览器，采取"浏览器请求、服务器响应"。通常是三层架构：<strong>展现层</strong>（浏览器只管显示网页）、<strong>处理层</strong>（Web 服务器跑业务逻辑）、<strong>数据层</strong>（数据库服务器管数据）。好处是界面统一、升级只需改服务器端、用标准 TCP/IP+HTTP 易扩展。</p>
-  <h3>P2P：人人都是客户，人人也是服务器</h3>
-  <p>P2P 是分布式对等模型：任意两个运行 P2P 软件的主机都能直接通信，不区分谁是请求方、谁是提供方。从本质看它仍用了 C/S，但强调"对等"——每个进程既当客户又当服务器。音视频流量推动了 P2P 的发展，它把网络流量从"垂直方向（都找中心服务器）"变成"水平方向（节点之间互传）"。</p>
-  <div class="story">
-    <div class="t">用"餐厅"来类比三种模式</div>
-    <p style="margin-bottom:0">C/S 是你（客户）主动去餐厅（服务器）点餐，餐厅一直开门等着；B/S 是你不用装专门的点餐 App，直接用浏览器这个"万能客户端"下单；P2P 则像一个聚餐群，群里每个人既可以把自己家的菜分享给别人，也能从别人那里夹菜——没有一个固定的"大厨中心"。</p>
-  </div>
-  <h3>服务器怎么同时伺候很多人：循环 vs 并发</h3>
-  <div class="tbl-wrap"><table class="tbl">
-    <tr><th>工作方式</th><th>典型协议</th><th>做法</th></tr>
-    <tr><td>循环方式 iterative</td><td>无连接 UDP</td><td>一次只服务一个客户，请求在队列里排队，按先后顺序处理（阻塞）</td></tr>
-    <tr><td>并发方式 concurrent</td><td>面向连接 TCP</td><td>主进程在熟知端口等连接，每来一个客户就 fork 一个从属进程用临时套接字专门伺候，主进程继续等下一个</td></tr>
-  </table></div>
-  <div class="note">记住：UDP 简单、常配循环服务；TCP 连接多、常配并发服务（主进程＋从属进程）。后面每个应用协议，你都可以带着"它是 C/S 还是 P2P、用 TCP 还是 UDP、端口是几号"这三个问题去看。</div>
+<h2>先建立整体印象：应用层在忙什么</h2>
+<p>前面几层把数据“怎么传”的问题解决了，这一层回到我们最熟悉的东西：上网打开的网页、收发的邮件、看的视频，这些具体应用是怎么工作的。应用层在 TCP/IP 分层模型里位于传输层之上，是最高层，再往上就是某个具体应用。它为不同主机上的应用进程之间的通信提供服务。先看本章八块内容地图。</p>
+<div class="vgrid"><div class="vcard"><div class="vc-t">7.1 应用层概述</div><div class="vc-d">应用进程怎么通信：C/S、B/S、P2P。</div></div><div class="vcard"><div class="vc-t">7.2 DNS 域名系统</div><div class="vc-d">把好记的域名翻译成 IP 地址。</div></div><div class="vcard"><div class="vc-t">7.3 电子邮件 SMTP</div><div class="vc-d">邮件怎么寄出、怎么取回。</div></div><div class="vcard"><div class="vc-t">7.4 FTP 文件传输</div><div class="vc-d">在不同系统之间传文件。</div></div><div class="vcard"><div class="vc-t">7.5 Web 服务</div><div class="vc-d">网页、URL、HTTP 与浏览器。</div></div><div class="vcard"><div class="vc-t">7.6 网络流媒体</div><div class="vc-d">边下边播的音视频应用。</div></div><div class="vcard"><div class="vc-t">7.7 CDN 与 P2P</div><div class="vc-d">内容分发网络和对等网络。</div></div><div class="vcard"><div class="vc-t">7.8 本章总结</div><div class="vc-d">把整章串成一条线。</div></div></div>
 </section>
-
-<!-- ===== 模块一：DNS ===== -->
 <section id="m1">
-  <div class="modtag"><em>模块 1</em> DNS 域名系统</div>
-  <h2>把好记的名字，翻译成机器用的 IP 地址</h2>
-  <p>计算机之间通信靠的是 IP 地址，可 IP 地址又长又没语义、谁也记不住。于是人们给机器取了有意义的名字（域名），但通信时还得用 IP。<strong>DNS 域名系统就是来解决这个矛盾的：把域名映射成 IP 地址。</strong></p>
-  <div class="story">
-    <div class="t">DNS 就像 114 查号台</div>
-    <p style="margin-bottom:0">你想给"吉林大学官网"打电话，可你只记得名字、不记得号码。你拨 114 查号台（本地域名服务器），查号台要么自己查到号码告诉你（递归），要么说"这个我得帮你问总台、总台告诉你问哪个分台"（迭代）。DNS 是一个联机的、<strong>分布式数据库系统</strong>，不是哪一台机器单打独斗。</p>
-  </div>
-  <h3>1.1 域名是一棵倒过来的树</h3>
-  <p>早期 ARPANET 靠一个 hosts.txt 文件列出所有主机名和 IP，主机都去一个站点下载。互联网一变大，这文件就臃肿到没法管了。1987 年 RFC 1034/1035 发布 DNS，改用<strong>层次化、基于域的命名树</strong>加分布式数据库。域名从右往左、从大到小：</p>
-  <div class="frame">
-    <div class="fseg h"><span class="b">根（.）</span><span class="s">树根</span></div>
-    <div class="fseg h"><span class="b">顶级域</span><span class="s">.com .cn .edu …</span></div>
-    <div class="fseg h"><span class="b">二级域名</span><span class="s">.jlu .tsinghua …</span></div>
-    <div class="fseg h"><span class="b">三级/四级</span><span class="s">www mail cs …</span></div>
-  </div>
-  <p>域名各分量用小数点 "." 隔开，总长不超过 255 个字符，每个分量不超过 63 字符，合法域名至少含一个点。例如 www.jlu.edu.cn：cn 是国家顶级域、edu 是二级域、jlu 是三级、www 是四级。</p>
-  <h4>顶级域名分三类</h4>
-  <div class="tbl-wrap"><table class="tbl">
-    <tr><th>类别</th><th>例子</th><th>说明</th></tr>
-    <tr><td>国家顶级域 ccTLD</td><td>.cn 中国 / .us 美国 / .uk 英国</td><td>目前 300 多个</td></tr>
-    <tr><td>基础设施域 .arpa</td><td>in-addr.arpa、ip6.arpa</td><td>专用于互联网基础设施（如反向解析）</td></tr>
-    <tr><td>通用顶级域 gTLD</td><td>.com .net .org .edu .gov .mil .info …</td><td>早期 20 个，2012 年起公司名也可做顶级域，截至 2020 已 1200 多个</td></tr>
-  </table></div>
-  <p>我国 .cn 下的二级域名分三类：<strong>类别域名 7 个</strong>（.edu.cn 教育、.gov.cn 政府、.org.cn 非营利、.net.cn 网络、.com.cn 工商金融、.ac.cn 科研、.mil.cn 国防）；<strong>行政区域名 34 个</strong>（bj 北京、he 河北……每个两个字母）；以及无类别域名。域名由 ICANN 统一管理，.edu.cn 下三级域名归 CERNET 管，其余归 CNNIC 管。</p>
-
-  <h3>1.2 四类域名服务器</h3>
-  <div class="tbl-wrap"><table class="tbl">
-    <tr><th>类型</th><th>管什么</th></tr>
-    <tr><td>根域名服务器</td><td>知道<strong>所有</strong>顶级域服务器的地址；全球共 13 套（a~m.rootservers.net），靠任播部署成 1700 多个节点。它不直接给 IP，而是告诉你下一步去找哪个顶级域服务器</td></tr>
-    <tr><td>顶级域服务器 TLD</td><td>管理该顶级域下所有二级域，收到查询给最终结果或指下一步</td></tr>
-    <tr><td>权限域名服务器</td><td>保存所辖"区（zone）"里主机名到 IP 的映射，主机都在它这里注册登记</td></tr>
-    <tr><td>本地域名服务器</td><td>每个 ISP 至少一个，离用户最近；主机发查询先交给它，也叫递归解析器</td></tr>
-  </table></div>
-
-  <h3>1.3 递归查询 vs 迭代查询</h3>
-  <p>主机向本地域名服务器查，一般用<strong>递归查询</strong>（你就帮我查到到底，别让我来回跑）；本地服务器向根服务器查，一般用<strong>迭代查询</strong>（你告诉我下一步找谁，我自己再去）。DNS 查询用 <strong>UDP 数据报，目的端口 53</strong>（用 UDP 是为了省开销）。</p>
-  <div class="stepper" id="st-dns">
-    <div class="stepbar"><div class="stepdots" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"></div></div>
-    <div class="stepbody"></div>
-    <div class="stepbtns"><button class="btn ghost prev">上一步</button><button class="btn next">下一步</button></div>
-  </div>
-  <div class="note">课件实例：查 <strong>www.jlu.edu.cn</strong> → 客户机先问本地服务器（递归）→ 本地服务器迭代地问根 → .cn → .edu.cn → 权限服务器，最终拿到 IP <strong>202.198.16.80</strong>，客户再用这个 IP 去发 HTTP 请求。</div>
-
-  <h3>1.4 DNS 报文长什么样</h3>
-  <p>DNS 报文分三部分：<strong>首部（基础结构）＋问题部分＋资源记录</strong>。查询和响应结构基本相同。首部 6 个字段各 2 字节：</p>
-  <div class="frame">
-    <div class="fseg h"><span class="b">标识 ID</span><span class="s">2B，请求与响应相同</span></div>
-    <div class="fseg h"><span class="b">标志 Flags</span><span class="s">2B</span></div>
-    <div class="fseg h"><span class="b">问题数</span><span class="s">2B</span></div>
-    <div class="fseg h"><span class="b">资源记录数</span><span class="s">2B</span></div>
-    <div class="fseg h"><span class="b">授权数</span><span class="s">2B</span></div>
-    <div class="fseg h"><span class="b">附加数</span><span class="s">2B</span></div>
-  </div>
-  <p>标志字段按位分：<strong>QR</strong>（0 请求 / 1 响应）、<strong>Opcode</strong>（0 标准查询 / 1 反向 / 2 服务器状态）、<strong>AA</strong>（授权应答）、<strong>TC</strong>（响应超 512 字节被截断）、<strong>RD</strong>（期望递归）、<strong>RA</strong>（服务器支持递归）、Z（保留必须为 0）、<strong>Rcode</strong>（返回码：0 无错 / 1 格式错 / 2 服务器失败 / 3 域名不存在 / 4 不支持查询类型 / 5 拒绝）。</p>
-  <p><strong>问题部分</strong>：查询名（要查的域名）＋查询类型＋查询类（通常 1=IN 互联网地址）。<strong>资源记录</strong>只有响应里才有，格式是：域名、类型、类、生存时间 TTL、资源数据长度、资源数据。</p>
-  <h4>常见资源记录类型</h4>
-  <div class="tbl-wrap"><table class="tbl">
-    <tr><th>类型</th><th>name 是什么</th><th>value 是什么</th></tr>
-    <tr><td>A</td><td>主机名</td><td>IPv4 地址</td></tr>
-    <tr><td>AAAA</td><td>主机名</td><td>IPv6 地址</td></tr>
-    <tr><td>CNAME</td><td>别名</td><td>规范主机名</td></tr>
-    <tr><td>NS</td><td>域名</td><td>管理它的权限域名服务器主机名</td></tr>
-    <tr><td>MX</td><td>域名</td><td>关联的 SMTP 邮件服务器名</td></tr>
-    <tr><td>PTR</td><td>IP 地址</td><td>对应的域名（反向解析）</td></tr>
-    <tr><td>SOA</td><td>域名</td><td>该 DNS 区域的权限信息</td></tr>
-    <tr><td>TXT</td><td>域名</td><td>说明文字</td></tr>
-  </table></div>
-  <div class="note"><strong>高速缓存</strong>：每个域名服务器都缓存最近用过的名字映射，靠 TTL 决定缓存多久（课件举例每项约存两天），大大减轻根服务器负担、减少网络往返。<strong>DNSSEC</strong> 则用私钥签名、公钥验证（RRSIG/DNSKEY/DS），保证应答真实完整、防篡改。</div>
+<div class="modtag"><em>模块 1</em> 概述与通信方式</div>
+<h2>应用层概述与三种通信方式：C/S、B/S、P2P</h2>
+<h3>应用进程之间的三种通信方式</h3>
+<p>网络应用都要靠不同主机上的应用进程之间通信、共同遵守协议来完成。位于不同主机上的进程，有三种通信方式：</p>
+<div class="vgrid"><div class="vcard"><div class="vc-t">C/S 客户/服务器</div><div class="vc-d">Client/Server，主从式架构，一个服务器服务多个客户。</div></div><div class="vcard"><div class="vc-t">B/S 浏览器/服务器</div><div class="vc-d">Browser/Server，可看作 C/S 的特例，客户端换成浏览器。</div></div><div class="vcard"><div class="vc-t">P2P 对等方式</div><div class="vc-d">Peer to Peer，每个主机既能请求服务也能提供服务。</div></div></div>
+<h3>C/S：主从式架构</h3>
+<p>服务器是主、客户端是从。服务器软件以多进程方式运行，可同时为多个客户服务，通常跑在性能强大的专用计算机上，承担复杂业务逻辑；客户端一般跑在普通电脑上，负责操作和显示。移动互联网里每个 APP 都是一个客户。客户是服务请求方，服务器是服务提供方，这描述的是进程之间服务和被服务的关系。</p>
+<div class="vgrid"><div class="vcard"><div class="vc-t">客户进程特点</div><div class="vc-d">通信时临时成为客户，主动发起，必须知道服务器 IP，可同时联系多个服务器。</div></div><div class="vcard"><div class="vc-t">服务器进程特点</div><div class="vc-d">始终运行、被动等待，不需要预先知道客户 IP，能同时处理多个请求。</div></div></div>
+<p>C/S 可以面向连接也可以无连接。面向连接时，通信关系一旦建立就是双向的，双方地位平等，都能收发数据。</p>
+<h3>B/S：客户端换成浏览器</h3>
+<p>B/S 采取浏览器请求、服务器响应的模式，用户界面通过浏览器实现，简单逻辑在客户端，主要复杂逻辑在服务器。它通常用三层架构实现：</p>
+<div class="vgrid"><div class="vcard"><div class="vc-t">展现层</div><div class="vc-d">浏览器只负责浏览，以超文本格式输入和展示信息。</div></div><div class="vcard"><div class="vc-t">处理层</div><div class="vc-d">Web 服务器承担业务逻辑和页面管理，执行事务处理。</div></div><div class="vcard"><div class="vc-t">数据层</div><div class="vc-d">数据库服务器负责数据处理，把结果返回给 Web 服务器。</div></div></div>
+<div class="vgrid"><div class="vcard"><div class="vc-t">界面统一、使用简单</div><div class="vc-d">客户端只需装浏览器。</div></div><div class="vcard"><div class="vc-t">易于维护</div><div class="vc-d">升级时只更新服务器端软件。</div></div><div class="vcard"><div class="vc-t">扩展性好、信息共享度高</div><div class="vc-d">采用标准 TCP/IP 和 HTTP，HTML 是开放格式。</div></div></div>
+<h3>P2P：人人平等的分布式模型</h3>
+<p>P2P 中每个主机既可以提供服务，也可以请求服务，任意结点之间可以直接通信。结点往往间歇性接入、IP 可能变化，不能保证永远在线。两个 P2P 进程不区分请求方和提供方，只要都运行 P2P 软件，就能平等通信、互相下载共享文档。</p>
+<div class="note">P2P 本质上仍使用了 C/S 方式，只是强调通信中的对等：每个 P2P 进程既是客户，也是服务器。音视频应用大量采用 P2P，减轻了服务器负载，也让流量从垂直方向变成很大一部分水平方向。</div>
 </section>
-<!-- ===== 模块二：电子邮件 ===== -->
 <section id="m2">
-  <div class="modtag"><em>模块 2</em> 电子邮件：SMTP / POP3 / IMAP / MIME</div>
-  <h2>异步通信的鼻祖：把信写好，慢慢送到</h2>
-  <p>电子邮件是互联网上最广泛的应用之一，是一种<strong>异步</strong>通信——你发完不用等对方立刻看。它有三个主要构件：<strong>用户代理</strong>（邮件客户端，写/发/读邮件）、<strong>邮件服务器</strong>（保存和转发邮件）、<strong>邮件传输协议</strong>。</p>
-  <div class="story">
-    <div class="t">寄信的类比</div>
-    <p style="margin-bottom:0">你写好信（用户代理），先丢进自己这边邮局的邮筒（发件方邮件服务器的缓存队列）；邮局之间按 <strong>SMTP</strong> 把信一站站转到对方城市的邮局（收件方邮件服务器），存进你朋友的邮箱；朋友再用 <strong>POP3/IMAP</strong> 从自己邮局把信取回家看。注意：送信（SMTP）和取信（POP3/IMAP）是两套完全不同的协议。</p>
-  </div>
-  <h3>2.1 一封邮件是怎么跑完的（六步）</h3>
-  <ol>
-    <li>发件人在用户代理里撰写、编辑邮件；</li>
-    <li>用户代理用 <strong>SMTP</strong> 把邮件发给发件方邮件服务器；</li>
-    <li>SMTP 服务器把邮件临时存进<strong>邮件缓存队列</strong>等待发送；</li>
-    <li>发件方 SMTP 客户与收件方 SMTP 服务器建立 TCP 连接，把队列里邮件依次发出；</li>
-    <li>收件方 SMTP 服务器收到后，放进收件人的<strong>用户邮箱</strong>等待读取；</li>
-    <li>收件人用用户代理、通过 <strong>POP3 或 IMAP</strong> 把邮件从服务器取回。</li>
-  </ol>
-  <h3>2.2 邮件的组成：信封＋内容</h3>
-  <div class="frame">
-    <div class="fseg t"><span class="b">信封</span><span class="s">MAIL FROM / RCPT TO（传输靠它）</span></div>
-    <div class="fseg h"><span class="b">首部 header</span><span class="s">From/To/Date/Subject/Cc…</span></div>
-    <div class="fseg p"><span class="b">空行</span><span class="s">分隔首部与主体</span></div>
-    <div class="fseg p"><span class="b">主体 body</span><span class="s">邮件正文</span></div>
-  </div>
-  <p>信封上最重要的是收件人地址，传输全靠它；用户打开邮箱后才看到内容。邮件地址格式是 <strong>邮箱名@邮箱所在主机域名</strong>（@读"at"），如 jcst@jlu.edu.cn——主机域名在全球唯一，用户名在该域内唯一。RFC 5322 规定首部格式（From、To 必选，Subject、Cc、Date、Reply-To 可选），正文自由写。</p>
-
-  <h3>2.3 SMTP：送信协议，端口 25</h3>
-  <p>SMTP（简单邮件传送协议）基于 <strong>TCP，熟知端口 25</strong>，是基于 ASCII 文本的"命令—响应"协议。它分三个阶段：<strong>连接建立 → 邮件传送 → 连接释放</strong>。一个邮件服务器既能当客户（往外发）也能当服务器（收别人的）。下面分步看一次完整对话。</p>
-  <div class="stepper" id="st-smtp">
-    <div class="stepbar"><div class="stepdots" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"></div></div>
-    <div class="stepbody"></div>
-    <div class="stepbtns"><button class="btn ghost prev">上一步</button><button class="btn next">下一步</button></div>
-  </div>
-  <div class="bits">S: 220 Service Ready<br>C: HELO abc.edu.cn<br>S: 250 OK<br>C: MAIL FROM: Ling@jlu.edu.cn<br>S: 250 OK<br>C: RCPT TO: Wang@abc.com<br>S: 250 OK<br>C: DATA<br>S: 354 Start mail input; end with &lt;CRLF&gt;.&lt;CRLF&gt;<br>C: From/To/Date/Subject/正文… .<br>S: 250 OK<br>C: QUIT<br>S: 221 Service closed</div>
-  <p>应答是三位数代码：<strong>2xx 成功</strong>（220 服务就绪、250 操作完成、221 关闭信道）、<strong>3xx 中间</strong>（354 开始输入、以 "." 结束）、<strong>4xx 临时失败</strong>、<strong>5xx 永久失败</strong>（550 邮箱不可用等）。</p>
-
-  <h3>2.4 取信协议：POP3 vs IMAP</h3>
-  <div class="tbl-wrap"><table class="tbl">
-    <tr><th></th><th>POP3（邮局协议 v3）</th><th>IMAP（网际报文存取协议）</th></tr>
-    <tr><td>端口</td><td>110（RFC 1939）</td><td>143（RFC 2060）</td></tr>
-    <tr><td>工作方式</td><td>客户/服务器，基于 TCP</td><td>客户/服务器，基于 TCP，<strong>联机协议</strong>，要先联网</td></tr>
-    <tr><td>邮件存哪</td><td>一般下载到本地后服务器可删除</td><td>留在服务器上，用户在服务器上建/管文件夹</td></tr>
-    <tr><td>特点</td><td>三阶段：认证（user/pass）→ 事务（list/retr/dele）→ 更新（quit）；响应 +OK / -ERR</td><td>只下载邮件首部（部分下载）、可按条件搜索、可只取 MIME 的一部分、维护会话状态</td></tr>
-  </table></div>
-
-  <h3>2.5 MIME：让邮件能发图片和附件</h3>
-  <p>原始 SMTP 只能传 7 位 ASCII 文本。<strong>MIME（多用途互联网邮件扩展）</strong>沿用 RFC 822 格式，加上消息体结构和非 ASCII 编码规则，就能传多媒体、二进制文件了，还用原来的邮件程序和协议传送。</p>
-  <ul>
-    <li><strong>Quoted-Printable</strong>：可打印 ASCII 不动；等号和 &gt;127 的字节，用两个十六进制数字前加 "=" 表示。如"系统"的 GB 码 CFB5CDB3 编码为 =CF=B5=CD=B3，等号本身编码为 =3D。</li>
-    <li><strong>Base64</strong>：把 24 位二进制分成 4 个 6 位组（0~63），依次用 A~Z、a~z、0~9、+、/ 表示，末尾不足补 =。如 01001001 00110001 01111001 分成 010010 010011 000101 111001，编码为 STE5。</li>
-  </ul>
-  <p>Content-Type 由类型/子类型组成：独立媒体五大类——text、image、audio、video、application；复合类型 multipart（mixed 混合 / alternative 选择 / parallel 并行 / digest 摘要）和 message。</p>
+<div class="modtag"><em>模块 2</em> 服务器工作方式</div>
+<h2>服务器怎么同时服务很多客户：循环与并发</h2>
+<h3>服务器进程的两种工作方式</h3>
+<p>服务器上的进程有两种工作方式：</p>
+<div class="vs"><div class="vs-col l"><div class="vs-h">循环方式 iterative</div><ul><li>一次只运行一个服务进程</li><li>多个客户请求按先后顺序依次响应</li><li>阻塞方式，处理完一个再处理下一个</li></ul></div><div class="vs-col r"><div class="vs-h">并发方式 concurrent</div><ul><li>可同时运行多个服务进程</li><li>每个进程响应某个特定客户</li><li>非阻塞方式，多个客户同时被服务</li></ul></div></div>
+<h3>无连接循环方式（UDP 常用）</h3>
+<p>使用无连接 UDP 的服务进程通常工作在循环方式，同一时间只服务一个客户。收到请求就发 UDP 数据报响应，其他客户请求在队列里排队，处理完一个再从队列取下一个。服务进程只用一个服务套接字，每个客户用自己端口的客户套接字。</p>
+<h3>面向连接并发方式（TCP 常用）</h3>
+<p>面向连接的 TCP 服务进程通常工作在并发方式，可同时服务多个客户。需要建立多条 TCP 连接，每条连接传完数据就释放。主服务进程（父进程）在熟知端口等待，一收到请求就创建一个从属服务进程（子进程），让它用临时套接字和该客户建立连接，主进程则继续在熟知端口等待其他客户。</p>
 </section>
-<!-- ===== 模块三：FTP / TFTP ===== -->
 <section id="m3">
-  <div class="modtag"><em>模块 3</em> 文件传输：FTP 与 TFTP</div>
-  <h2>跨不同系统传文件：FTP 的两条连接</h2>
-  <p>不同计算机存储格式、目录结构、命令、访问控制都不一样，直接传文件很麻烦。<strong>FTP（文件传输协议，RFC 959）</strong>就是为屏蔽这些系统细节而生，让异构网络中任意计算机之间都能传文件，基于 TCP 提供可靠传输。</p>
-  <div class="story">
-    <div class="t">FTP 的巧妙之处：用两条连接，而不是一条</div>
-    <p style="margin-bottom:0">你去邮局寄大包裹：一条专线（<strong>控制连接，端口 21</strong>）一直开着，专门用来"对话"——你发什么命令、我回什么话；真正搬包裹时，另开一条临时的<strong>数据连接（端口 20）</strong>，搬完就拆。这样"说事儿"和"干活"互不干扰。控制连接在整个会话期间保持，数据连接传完文件就关闭。</p>
-  </div>
-  <div class="frame">
-    <div class="fseg h"><span class="b">控制连接</span><span class="s">TCP 21 端口，全程保持，传命令不传输文件</span></div>
-    <div class="fseg t"><span class="b">数据连接</span><span class="s">TCP 20 端口，传完即关，真正传文件</span></div>
-  </div>
-  <p>服务器主进程打开 21 端口等连接，客户用任意本地端口连上来；主进程收到请求后启动从属进程处理，处理完就结束，主进程回去继续等下一个客户（和前面"并发服务"一致）。</p>
-  <h3>两种工作模式：谁主动发起数据连接</h3>
-  <div class="tbl-wrap"><table class="tbl">
-    <tr><th>模式</th><th>数据连接谁发起</th><th>做法</th></tr>
-    <tr><td>主动模式 PORT</td><td>服务器发起</td><td>服务器用 20 端口去连客户用 PORT 命令告诉它的端口 Y</td></tr>
-    <tr><td>被动模式 PASV</td><td>客户端发起</td><td>服务器被动监听一个端口 Z，客户主动连 Z（常用于客户在防火墙/NAT 后）</td></tr>
-  </table></div>
-  <h4>常用命令速查</h4>
-  <div class="tbl-wrap"><table class="tbl">
-    <tr><th>命令</th><th>作用</th></tr>
-    <tr><td>USER / PASS</td><td>发用户名 / 口令登录</td></tr>
-    <tr><td>LIST</td><td>列目录文件清单（经数据端口返回）</td></tr>
-    <tr><td>RETR file</td><td>从服务器取回文件（get）</td></tr>
-    <tr><td>STOR file</td><td>把文件上传到服务器（put）</td></tr>
-    <tr><td>TYPE A / I</td><td>文件类型：A=ASCII 码，I=图像（二进制）</td></tr>
-    <tr><td>PORT / QUIT / ABOR / SYST</td><td>告知客户地址端口 / 注销 / 放弃当前传输 / 返回系统类型</td></tr>
-  </table></div>
-  <p>应答码和 SMTP 类似按位：1yz 肯定预备、2yz 完成、3yz 中间、4yz 暂时否定、5yz 永久否定。</p>
-  <h3>TFTP：极简的 UDP 文件传输</h3>
-  <p><strong>TFTP（简单文件传输协议）</strong>很小、易实现，用 <strong>C/S ＋ UDP</strong>（服务器端口 69），因为 UDP 不可靠所以它自己要做差错控制。它没有命令集、不能列目录、不做身份鉴别，只支持文件读写；每传一个 512 字节的"块（block）"就等确认（类似停止等待），块从 1 编号；最后一个不足 512 字节的块天然标志文件结束——若文件正好是 512 的整数倍，还要补发一个空数据块表示结束。</p>
+<div class="modtag"><em>模块 3</em> DNS 与域名空间</div>
+<h2>好记的名字怎么来：DNS 与层次化域名</h2>
+<h3>为什么需要 DNS</h3>
+<p>计算机之间通信基于 IP 地址，但 IP 地址抽象、无语义、不好记。人们想给计算机取有语义、好记的名字，可通信时又必须用 IP 地址。DNS 域名系统就是解决这个矛盾：把域名映射成 IP 地址。</p>
+<h3>从 Hosts.txt 到域名系统</h3>
+<p>ARPANET 时期用一个 Hosts.txt 文件列出所有计算机名和 IP，大家从指定站点下载。随着互联网发展，文件越来越大、难以管理，需要集中管理防止重名。1987 年发布 RFC 1034、RFC 1035，采用层次的、基于域的命名模式，用分布式数据库实现。</p>
+<h3>DNS 是联机分布式数据库</h3>
+<p>DNS 是互联网重要基础设施，向所有需要域名解析的应用提供服务。它用层次结构的命名树给主机命名，是一个联机分布式数据库系统。域名解析由若干域名服务器程序完成，运行这些程序的结点叫名字服务器或域名服务器。</p>
+<h3>域名空间的层次结构</h3>
+<p>域名由若干分量组成，用小数点隔开，总长不超过 255 个字符，每个分量不超过 63 字符，结构是“……三级域名.二级域名.顶级域名”。</p>
+<h3>顶级域名分三类</h3>
+<div class="vgrid"><div class="vcard"><div class="vc-t">国家或地区顶级域 ccTLD</div><div class="vc-d">.cn 中国、.us 美国、.uk 英国，有 300 多个。</div></div><div class="vcard"><div class="vc-t">基础设施域 .arpa</div><div class="vc-d">专用于互联网基础设施，如 in-addr.arpa、ip6.arpa。</div></div><div class="vcard"><div class="vc-t">通用顶级域 gTLD</div><div class="vc-d">.com、.org、.net 等，截至 2020 年已注册 1200 多个。</div></div></div>
+<p>国家顶级域名 .cn 下的二级域名分三类：类别域名（如 .edu.cn 教育、.gov.cn 政府、.com.cn 企业）、行政区域名（两个字母，如北京 bj、河北 he）、无类别域名。通用顶级域名里，.com 表示公司、.net 网络服务、.org 非营利组织、.edu 教育（美国专用）等。</p>
+<h3>域名怎么管理</h3>
+<p>域名管理机构分级负责注册。全球层面是 ICANN，ccTLD 下的二级域名由各国自行确定，三级域名由所属二级域名机构负责。我国 .edu.cn 下三级域名由 CERNET 负责，其他二级域名由中国互联网络信息中心 CNNIC 负责。</p>
 </section>
-<!-- ===== 模块四：WWW 与 HTTP ===== -->
 <section id="m4">
-  <div class="modtag"><em>模块 4</em> 万维网 WWW 与 HTTP</div>
-  <h2>你每天在浏览器里做的事，就是这一层</h2>
-  <p>Web 应用由三部分组成：<strong>Web 服务器</strong>（存着所有资源）、<strong>浏览器</strong>（在客户机上请求、解释并显示页面）、<strong>HTTP</strong>（客户浏览网页资源用的协议）。浏览器点一个链接后发生的事：分析 URL → 让 DNS 解析出 IP → 建立 TCP 连接 → 发 HTTP 请求 → 服务器返回 HTML 响应 → 浏览器解释显示 → 释放 TCP 连接。</p>
-  <div class="story">
-    <div class="t">HTTP 就像"按固定格式点菜"</div>
-    <p style="margin-bottom:0">你（浏览器）走进餐厅（服务器），不能随便说"给我来点吃的"，得照格式报：<strong>方法＋菜名（URL）＋协议版本</strong>；后厨回你也照格式：<strong>状态码＋说明＋菜（内容）</strong>。一来一回就是一次 HTTP 事务。这套规矩就是 HTTP。</p>
-  </div>
-
-  <h3>4.1 URL：互联网资源的唯一地址</h3>
-  <div class="formula">&lt;协议&gt;://&lt;主机&gt;:&lt;端口&gt;/&lt;路径&gt;</div>
-  <p>例如 <span class="bits" style="display:inline;padding:2px 8px">http://www.XXXXX.com:8000/comics.php</span>：协议是 http，主机是 www.XXXXX.com，端口 8000，路径是 /comics.php。确定主机后端口和路径可省略。浏览器还常帮你自动补全省略的 http:// 和 www。</p>
-
-  <h3>4.2 HTTP 是什么：无状态、面向事务、跑在 TCP 上</h3>
-  <p>HTTP 在传输层用 <strong>TCP，默认 80 端口</strong>，是<strong>面向事务的客户/服务器协议</strong>，能可靠交换文本、声音、图像等各类多媒体。两个关键性质：<strong>无状态</strong>——服务器不保留之前请求的状态；HTTP 本身"无连接"，虽然它用的 TCP 是面向连接的。</p>
-  <div class="tbl-wrap"><table class="tbl">
-    <tr><th>版本</th><th>标准</th><th>特点</th></tr>
-    <tr><td>HTTP/1.0</td><td>RFC 1945（1996）</td><td>无状态，默认非持久连接</td></tr>
-    <tr><td>HTTP/1.1</td><td>RFC 2616（1999）</td><td>默认持久连接＋流水线，缓存优化、断点续传</td></tr>
-    <tr><td>HTTPS</td><td>HTTP＋TLS</td><td>在 TCP 之上加 TLS 层提供安全</td></tr>
-    <tr><td>HTTP/2</td><td>RFC 7540（2015）</td><td>二进制格式、多路复用、头压缩、服务端推送，降延迟提带宽利用率</td></tr>
-  </table></div>
-
-  <h3>4.3 非持久连接 vs 持久连接</h3>
-  <div class="tbl-wrap"><table class="tbl">
-    <tr><th></th><th>非持久连接（HTTP/1.0 默认）</th><th>持久连接（HTTP/1.1 默认）</th></tr>
-    <tr><td>一个对象</td><td>两阶段：建 TCP 连接 → 请求/传对象 → 关闭</td><td>同一 TCP 连接上反复请求/响应，传完保持连接</td></tr>
-    <tr><td>慢启动</td><td>每个对象都要经历一次 TCP 慢启动</td><td>经历较少慢启动，省往返时间</td></tr>
-    <tr><td>流水线</td><td>不支持</td><td>支持流水线，但响应要按序</td></tr>
-  </table></div>
-  <div class="warn">课件算例：一个页面含 index.html 加 2 幅 jpg 图像——HTTP/1.0 非持久要<strong>三次完整的 TCP 连接</strong>（三次握手＋三次 HTTP）。若一页有 100 张图呢？这就是非持久连接的痛点，也是 1.1 持久连接要解决的问题。</div>
-
-  <h3>4.4 HTTP 报文：三部分结构</h3>
-  <p>请求报文和响应报文都由<strong>开始行＋首部行＋实体主体</strong>三部分组成，各部分之间用空行（CRLF）分隔。</p>
-  <h4>请求报文的开始行 = 请求行：方法  URL  版本</h4>
-  <div class="tbl-wrap"><table class="tbl">
-    <tr><th>方法</th><th>含义</th></tr>
-    <tr><td>GET</td><td>请求读取由 URL 标识的信息（最常用）</td></tr>
-    <tr><td>HEAD</td><td>只读取该信息的首部</td></tr>
-    <tr><td>POST</td><td>给服务器添加信息（如提交表单、注释）</td></tr>
-    <tr><td>PUT</td><td>在指定 URL 下存储一个文档</td></tr>
-    <tr><td>DELETE</td><td>删除指定 URL 标识的资源</td></tr>
-    <tr><td>OPTIONS / TRACE / CONNECT</td><td>请求选项信息 / 环回测试 / 用于代理服务器</td></tr>
-  </table></div>
-  <h4>响应报文的开始行 = 状态行：版本  状态码  短语</h4>
-  <div class="tbl-wrap"><table class="tbl">
-    <tr><th>状态码</th><th>类别含义</th><th>典型例子</th></tr>
-    <tr><td>1xx</td><td>通知信息：请求收到/正在处理</td><td>—</td></tr>
-    <tr><td>2xx</td><td>成功</td><td><strong>200 OK</strong>：请求成功，对象在响应数据里</td></tr>
-    <tr><td>3xx</td><td>重定向，需进一步动作</td><td><strong>301 Moved Permanently</strong>：对象永久移走，新地址在 Location</td></tr>
-    <tr><td>4xx</td><td>客户差错</td><td><strong>400 Bad Request</strong>：服务器看不懂；<strong>404 Not Found</strong>：找不到文档</td></tr>
-    <tr><td>5xx</td><td>服务器差错</td><td><strong>505 HTTP Version Not Supported</strong>：不支持该 HTTP 版本</td></tr>
-  </table></div>
-
-  <h3>4.5 无状态带来的两件事：认证与 Cookie</h3>
-  <p>HTTP 无状态，服务器默认记不住你是谁。要保护页面，常用 HTTP 认证：请求里不带凭证，服务器回 <strong>401 + WWW-authenticate</strong>，浏览器下次在请求头带上 <strong>Authorization: &lt;凭证&gt;</strong>。</p>
-  <p>但光认证还不够——你登录淘宝后一连点好几个页面，服务器怎么知道还是同一个人？这就靠 <strong>Cookie</strong>：服务器在响应首部用 <strong>Set-Cookie</strong> 发一个唯一编号给浏览器；之后浏览器每次请求都在请求头里带上这个 Cookie；Cookie 存在用户主机上，由浏览器管理，服务器后端数据库把它当关键字记录用户。</p>
-  <div class="card">
-    <p style="margin-bottom:6px"><strong>Cookie 一般 5 个字段：</strong>域（来自何方）、路径（服务器文件树中哪些部分可用）、内容（"名字=值"，最多 4K，只是字符串、不是可执行程序）、安全（只向安全连接返回）等。</p>
-    <p style="margin-bottom:0">Cookie 是把双刃剑：能做个性化推荐、记录购物车、保持登录；也能跨站跟踪用户浏览痕迹、泄露隐私。用户可以在浏览器里限制 Cookie。（注意：Cookie 里存的只是文本串，不是病毒，"Cookie 能嵌间谍程序"是误区。）</p>
-  </div>
-
-  <h3>4.6 代理服务器 / Web 缓存</h3>
-  <p>代理服务器又叫<strong>万维网高速缓存（Web cache）</strong>，代理浏览器向源服务器发请求，把最近请求过的响应暂存在本地。新请求来时，若缓存里已有该对象就直接返回，不必再绕远路去互联网找——<strong>减少访问互联网服务器的时延、节省出口带宽</strong>。课件用校园网出口举例：所有流量本来都挤在一条 2 Mbit/s 的大链路上，放了缓存后，很多重复对象根本不用出校园。</p>
-  <div class="note">附带一提：网页本身分<strong>静态文档</strong>（存好就不变）和<strong>动态/活动文档</strong>（服务器或浏览器端实时生成，典型技术 AJAX＝HTML+CSS＋DOM＋XML＋异步＋JavaScript）；浏览器架构则含用户界面、浏览器引擎、渲染引擎、网络、JS 解析器、数据存储（Cookie）等部件。</div>
+<div class="modtag"><em>模块 4</em> 域名服务器与解析</div>
+<h2>域名怎么变成 IP：服务器体系与解析过程</h2>
+<h3>四类域名服务器</h3>
+<p>域名服务器系统也按域名层次树状安排，每个名字服务器管辖一部分域。按管辖范围从大到小分四类：</p>
+<div class="vgrid"><div class="vcard"><div class="vc-t">根名字服务器</div><div class="vc-d">最重要，知道所有顶级域名服务器的域名和 IP。</div></div><div class="vcard"><div class="vc-t">顶级域名字服务器</div><div class="vc-d">管理在该顶级域注册的所有二级域名。</div></div><div class="vcard"><div class="vc-t">权限域名服务器</div><div class="vc-d">保存本区主机域名到 IP 的映射，主机必须在此注册。</div></div><div class="vcard"><div class="vc-t">本地域名服务器</div><div class="vc-d">也叫递归服务器，离用户最近，主机的查询先发给它。</div></div></div>
+<h3>根服务器：13 套系统、全球任播</h3>
+<p>互联网上共有 13 个不同 IP 地址的根服务器系统（a 到 m.rootservers.net），但通过任播技术在全球分布大量节点，同一 IP 对应多个节点，提升速度和冗余。根服务器不直接把域名转成 IP，迭代查询时它告诉本地服务器下一步该找哪个顶级域名服务器。</p>
+<h3>本地解析</h3>
+<p>应用进程把域名放在 DNS 请求报文（UDP 数据报，目的端口 53）发给本地域名服务器，用 UDP 是为了减少开销。本地服务器查到后把 IP 放在应答报文返回。若所查主机在本地 ISP 范围内可立即解析，否则再去询问其他服务器。</p>
+<h3>递归查询与迭代查询</h3>
+<div class="vs"><div class="vs-col l"><div class="vs-h">递归查询 recursive</div><ul><li>主机向本地服务器一般用递归</li><li>被查询服务器以 DNS 客户身份替你继续查</li><li>最终要么给答案，要么报错</li><li>较少在服务器之间使用</li></ul></div><div class="vs-col r"><div class="vs-h">迭代查询 iterative</div><ul><li>本地服务器向根服务器一般用迭代</li><li>被查询服务器返回下一步该找谁</li><li>由查询者自己一步步问下去</li><li>通常使用</li></ul></div></div>
+<h3>解析示例</h3>
+<p>以查询 www.jlu.edu.cn 为例：无子域代理时，edu.cn 服务器直接返回 IP；有子域代理时，edu.cn 发现该地址已代理出去，先返回 jlu 域名服务器地址，客户再向 jlu.edu.cn 查询拿到 IP，然后才用这个 IP 发 HTTP 请求。</p>
 </section>
-<!-- ===== 模块五：流媒体 ===== -->
 <section id="m5">
-  <div class="modtag"><em>模块 5</em> 流媒体应用</div>
-  <h2>边下边播：为什么能不下载完就开始看</h2>
-  <p>你在线看视频时，不用把整集下载完就能从头播——这就是<strong>流式存储媒体</strong>。课件把三种流媒体应用按延迟分了档：<strong>点播</strong>（&lt;10 秒延迟，从任一点开始播）、<strong>直播</strong>（几秒延迟，像电视）、<strong>实时交互式会议</strong>（&lt;400 ms，VR 要求 &lt;25 ms，差一点就听着别扭）。</p>
-  <div class="story">
-    <div class="t">和"整集下载"对比</div>
-    <p style="margin-bottom:0">整集下载像先把整本书买回来才开始读；流式媒体像"读到第 1 页、同时后台在送第 2 页"。它在播放端设一个<strong>缓存</strong>：先攒一小段再播，网络偶尔抖一下，缓存里的余量就能顶住——把网络抖动抹平。代价是多了一点播放延迟。</p>
-  </div>
-  <h3>5.1 视频怎么压：MPEG 的帧间编码</h3>
-  <p>原始视频太大（一张 1024×768×24bit 图片 ≈ 2.4 MB，每秒 30 帧就是约 72 MB/s）。MPEG 视频压缩利用了相邻帧大同小异的特点，三种帧：</p>
-  <div class="tbl-wrap"><table class="tbl">
-    <tr><th>帧</th><th>名字</th><th>怎么编</th></tr>
-    <tr><td>I 帧</td><td>帧内编码</td><td>单独压缩成完整静态图像；必须周期性插入，是随机存取的入口</td></tr>
-    <tr><td>P 帧</td><td>前向预测</td><td>只记录和前一个 I/P 帧相比的变化</td></tr>
-    <tr><td>B 帧</td><td>双向预测</td><td>参考前后两个帧</td></tr>
-  </table></div>
-  <p>一组连续帧叫 <strong>GOP（图像组）</strong>：1 个 I 帧后跟一串 P/B 帧，循环往复。I 帧是"完整锚点"，P/B 帧都依赖它——这就是为什么流里<strong>必须周期性插入 I 帧</strong>，否则一旦丢个关键帧后面就花了。</p>
-
-  <h3>5.2 流式媒体的协议栈</h3>
-  <div class="tbl-wrap"><table class="tbl">
-    <tr><th>层</th><th>协议</th><th>干什么</th></tr>
-    <tr><td>信令/播放控制</td><td>RTSP / SIP / H.323</td><td>控制播放、录制、暂停</td></tr>
-    <tr><td>实时数据传输</td><td>RTP（在 UDP 上）</td><td>端到端实时多媒体数据，不带 QoS 保证</td></tr>
-    <tr><td>QoS 监控</td><td>RTCP</td><td>监视服务质量、反馈、多流同步</td></tr>
-    <tr><td>媒体描述</td><td>SDP</td><td>描述会话信息</td></tr>
-  </table></div>
-  <h4>RTSP：互联网录像机的遥控器</h4>
-  <p><strong>RTSP（实时流协议）</strong>用一组方法控制播放（播放/录制/暂停），但它<strong>本身不传送媒体数据</strong>——数据走 RTP/RTCP。它是一个<strong>有状态的协议</strong>，会记录"这个用户现在在播第几秒"；而 HTTP 默认无状态。可以把 RTSP 想成"互联网录像机遥控器"。</p>
-  <h4>RTP 与 RTCP：一对搭档</h4>
-  <p><strong>RTP</strong> 在端到端之间传输实时多媒体数据，不提供服务质量保证（没有重传）；<strong>RTCP</strong> 在 RTP 传数据的同时做 QoS 监视、反馈和多流（比如视频流＋音频流）同步。RTP 和 RTCP 配合使用，RTP 数据端口和 RTCP 控制端口紧挨。</p>
-  <h4>WebRTC：浏览器里直接 P2P 通话</h4>
-  <p><strong>WebRTC</strong>（Google 捐出）让浏览器之间直接通音视频（实时交互式应用），用 SRTP/SRTCP 加密；还解决了"两边都在内网，怎么直接连"的问题：用 ICE 框架＋STUN（穿透 NAT 拿外网地址）＋TURN（实在打不通就中继）做内网穿透。</p>
-
-  <h3>5.3 自适应码率：根据网速动态调清晰度</h3>
-  <p><strong>DASH</strong> 把一个视频编码成多个版本，切成 <strong>2~10 秒</strong>的片段，放在 HTTP 服务器上；客户端根据网络情况自动切换版本码率，就是 <strong>ABR（自适应码率流）</strong>。</p>
-  <ul>
-    <li><strong>基于吞吐量</strong>：吞吐量变了，就切到更高/更低码率的版本。</li>
-    <li><strong>基于缓冲</strong>：靠播放缓冲区填得快不快判断——攒得快就切高码率（看着清晰），攒得慢就切低码率（不卡顿）。</li>
-  </ul>
-  <p><strong>SVC（可伸缩视频编码）</strong>是另一条路：把视频分成"一个基础层＋多个增强层"，解码端只收自己收得动的层数——这样同一份编码就能适应不同带宽，不用为每种码率单独编码。</p>
+<div class="modtag"><em>模块 5</em> DNS 报文与安全</div>
+<h2>DNS 报文、资源记录、安全与高速缓存</h2>
+<h3>DNS 报文的三部分</h3>
+<p>DNS 报文分三部分：基础结构（报文首部）、问题、资源记录。请求和响应结构基本相同，分查询请求和查询响应两类。首部含标识 ID、标志、问题数、资源记录数、授权资源记录数、附加资源记录数。</p>
+<h3>标志字段的含义</h3>
+<div class="vgrid"><div class="vcard"><div class="vc-t">QR</div><div class="vc-d">请求为 0、响应为 1。</div></div><div class="vcard"><div class="vc-t">Opcode</div><div class="vc-d">0 标准查询、1 反向查询、2 服务器状态请求。</div></div><div class="vcard"><div class="vc-t">AA、TC</div><div class="vc-d">AA 授权应答；TC 表示响应超 512 字节被截断。</div></div><div class="vcard"><div class="vc-t">RD、RA</div><div class="vc-d">RD 期望递归；RA 表示服务器支持递归。</div></div><div class="vcard"><div class="vc-t">Rcode</div><div class="vc-d">返回码，0 无错、3 域名不存在、5 拒绝等。</div></div></div>
+<h3>问题部分与资源记录</h3>
+<p>问题部分通常只有一个问题，含查询名（被查域名）、查询类型（通常 A 表示由域名取 IP）、查询类（通常互联网地址 IN）。资源记录只在响应中出现，回答、授权、附加三个区域都用资源记录格式，含域名、类型、类、生存时间 TTL、资源数据长度和资源数据。</p>
+<h3>常见资源记录类型</h3>
+<div class="vgrid"><div class="vcard"><div class="vc-t">A、AAAA</div><div class="vc-d">A 把主机名映射到 IPv4 地址，AAAA 映射到 IPv6 地址。</div></div><div class="vcard"><div class="vc-t">CNAME</div><div class="vc-d">把别名指向规范名称。</div></div><div class="vcard"><div class="vc-t">NS</div><div class="vc-d">指出管理该域的权限名称服务器。</div></div><div class="vcard"><div class="vc-t">MX</div><div class="vc-d">指出该域关联的邮件服务器。</div></div><div class="vcard"><div class="vc-t">PTR</div><div class="vc-d">由 IP 反查域名；SOA 给出区域权限信息；TXT 放说明。</div></div></div>
+<h3>DNS 安全：DNSSEC</h3>
+<p>DNS 最初没有强大的安全机制。DNSSEC 靠数字签名保证应答的真实性和完整性：域名服务器用私钥对资源记录签名，解析服务器用公钥验证，验证失败说明报文可能假冒或被篡改。工作时解析器除了 A 记录，还会收到 RRSIG 签名记录，并通过 DNSKEY 记录拿到公钥来验证。</p>
+<h3>高速缓存</h3>
+<p>每个域名服务器都维护高速缓存，存放最近用过的名字和映射来源，能大大减轻根服务器负荷、减少查询报文数量。每项内容设计时器，超时就清除（例如只存两天）。缓存时间长可减少网络开销，时间短则提高域名转换的准确性。</p>
 </section>
-
-<!-- ===== 模块六：CDN 与 P2P ===== -->
 <section id="m6">
-  <div class="modtag"><em>模块 6</em> CDN 与 P2P</div>
-  <h2>让内容离你更近，让节点互相帮忙</h2>
-  <h3>6.1 CDN：把内容搬到离用户最近的地方</h3>
-  <p>假设你在长春看一个架在广州的视频源，光把数据搬过来就慢。<strong>CDN（内容分发网络）</strong>在全国各城市部署一堆<strong>边缘服务器（CDN 节点）</strong>，把热门内容缓存到边缘；用户就近访问，时延大降，还能分担源服务器压力、防 DDoS。</p>
-  <p>它怎么把用户"引导"到最近节点？靠 <strong>GSLB（全局服务器负载均衡）＋CNAME 解析</strong>：网站把自己的域名 CNAME 到 CDN 域名，用户向 DNS 查询时，GSLB 根据用户位置返回最近的 CDN 边缘服务器地址，于是流量就被吸引到就近节点，减轻原始服务器负担。</p>
-  <h3>6.2 P2P：节点之间互相传</h3>
-  <p>互联网上的计算机本来都是独立的，P2P 应用把它们的<strong>虚拟连接</strong>组织成一张"覆盖网络（overlay network）"——逻辑上互联，物理上可能隔着千山万水。任意两个节点都能直接通信，不区分客户/服务器，每个节点既下载又上传。按结构分三类：</p>
-  <div class="tbl-wrap"><table class="tbl">
-    <tr><th>结构</th><th>特点</th><th>例子</th></tr>
-    <tr><td>集中式目录</td><td>有个中心服务器记录"谁在哪、有什么资源"（但数据传输不经过它）</td><td>早期 Napster</td></tr>
-    <tr><td>非集中式（洪泛）</td><td>没有中心，请求在覆盖网络里逐跳广播，靠带宽大的超级节点</td><td>Gnutella 早期</td></tr>
-    <tr><td>混合式</td><td>超级节点＋集中目录＋洪泛结合</td><td>Skype</td></tr>
-  </table></div>
-  <h4>BitTorrent：把文件切块，人人互传</h4>
-  <p>下载者拿到一个小的<strong>种子文件 torrent</strong>，先找 <strong>tracker</strong>（跟踪服务器），它记录当前有哪些节点有这个文件。整个大文件被切成固定大小的<strong>块（block，通常 256 KB）</strong>；每个节点只持有部分块，大家互相交换自己缺的块——你上传的同时也在下载。</p>
-  <h4>DHT：连 tracker 都不要</h4>
-  <p><strong>DHT（分布式哈希表）</strong>用 Kademlia 算法，给每个节点一个 <strong>160 位的节点 ID</strong>；文件也用哈希算出一个 160 位的"info hash"，谁存这个文件就把自己的节点 ID 和这个 hash 关联起来。查资源时，用"后继节点 successor"的思路，一步步把请求送到 ID 最接近该 hash 的节点，就能在一张巨大的 P2P 网络里找到谁有这个文件——完全不需要中心 tracker。</p>
-  <div class="note">一句话收束：CDN 是"中心化地把内容推到边缘"，P2P 是"去中心化地让节点互传"；前者靠 GSLB/CNAME 就近引流，后者靠覆盖网络、分块和 DHT 自组织。两者都是为了把内容更快地送到用户手里。</div>
+<div class="modtag"><em>模块 6</em> 邮件系统与 SMTP</div>
+<h2>邮件怎么寄出：邮件系统与 SMTP</h2>
+<h3>电子邮件：最广泛的异步应用</h3>
+<p>电子邮件是一种异步通信媒介，使用方便、传递迅速、费用低廉，能传送文字、声音、图像等多种信息。它采用客户/服务器模式，系统有三个主要构件：</p>
+<div class="vgrid"><div class="vcard"><div class="vc-t">用户代理</div><div class="vc-d">邮件客户端软件，是编辑、发送、接收、阅读邮件的入口。</div></div><div class="vcard"><div class="vc-t">邮件服务器</div><div class="vc-d">保存用户邮件，负责把邮件转发到接收方服务器。</div></div><div class="vcard"><div class="vc-t">传输协议</div><div class="vc-d">发送用 SMTP，读取用 POP3 或 IMAP。</div></div></div>
+<h3>一封邮件的旅程</h3>
+<div class="flow"><div class="flow-item"><span class="fi-no">1</span><div class="fi-tx"><div class="fi-t">撰写</div><div class="fi-d">发件人用用户代理编辑邮件。</div></div></div><div class="flow-item"><span class="fi-no">2</span><div class="fi-tx"><div class="fi-t">提交</div><div class="fi-d">用户代理用 SMTP 发给发送方服务器，暂存邮件缓存队列。</div></div></div><div class="flow-item"><span class="fi-no">3</span><div class="fi-tx"><div class="fi-t">转发</div><div class="fi-d">发送方服务器与接收方服务器建立 TCP 连接，依次发出。</div></div></div><div class="flow-item"><span class="fi-no">4</span><div class="fi-tx"><div class="fi-t">投递</div><div class="fi-d">接收方服务器把邮件放入收件人邮箱。</div></div></div><div class="flow-item"><span class="fi-no">5</span><div class="fi-tx"><div class="fi-t">读取</div><div class="fi-d">收件人用 POP3 或 IMAP 读取。</div></div></div></div>
+<h3>邮件由信封和内容组成</h3>
+<p>信封上最重要的是收件人地址，传输过程靠信封信息传送。内容分首部和主体，首部必须有 From 和 To，还可有 Subject、Cc、Date 等，主体是正文。RFC 5322 规定邮件格式，只规定首部格式，主体让用户自由撰写。邮件地址格式是“收件人邮箱名@邮箱所在主机域名”，@ 读作 at。</p>
+<h3>SMTP：基于文本的发送协议</h3>
+<p>SMTP 用客户/服务器方式，是基于 ASCII 文本的协议，邮件必须为 7 位 ASCII，客户和服务器用命令—响应方式交互。一个邮件服务器既可作客户也可作服务器。通信分三个阶段：</p>
+<div class="flow"><div class="flow-item"><span class="fi-no">1</span><div class="fi-tx"><div class="fi-t">连接建立</div><div class="fi-d">用默认端口 25 建立 TCP 连接，发 HELO，服务器回 250 OK。</div></div></div><div class="flow-item"><span class="fi-no">2</span><div class="fi-tx"><div class="fi-t">邮件传送</div><div class="fi-d">从 MAIL 命令开始，按收件人发 RCPT，再用 DATA 传内容。</div></div></div><div class="flow-item"><span class="fi-no">3</span><div class="fi-tx"><div class="fi-t">连接释放</div><div class="fi-d">发 QUIT，服务器回 221 同意关闭。</div></div></div></div>
+<div class="note">SMTP 不使用中间邮件服务器，连接直接建立在发送方 SMTP 客户和接收方 SMTP 服务器之间。应答用三位数字代码，如 220 服务就绪、250 操作完成、550 邮箱不可用。</div>
 </section>
-
-<!-- ===== 知识地图回顾 ===== -->
+<section id="m7">
+<div class="modtag"><em>模块 7</em> 邮件读取与 MIME</div>
+<h2>邮件怎么取回：POP3、IMAP 与 MIME</h2>
+<h3>两个邮件读取协议</h3>
+<p>SMTP 负责发送和转发，读取邮件则用 POP3 或 IMAP：</p>
+<div class="vs"><div class="vs-col l"><div class="vs-h">POP3 邮局协议</div><ul><li>RFC 1939 定义，非常简单</li><li>基于 TCP，端口 110</li><li>三阶段：认证、事务、更新</li><li>通常把邮件下载到本地</li></ul></div><div class="vs-col r"><div class="vs-h">IMAP 网际报文存取</div><ul><li>基于 TCP，端口 143，联机协议</li><li>先只下载邮件首部</li><li>可在服务器上管理文件夹、搜索邮件</li><li>邮件默认留在服务器，需常联网</li></ul></div></div>
+<h3>POP3 的三个阶段</h3>
+<div class="vgrid"><div class="vcard"><div class="vc-t">认证</div><div class="vc-d">用 user、pass 登录，服务器回 +OK 或 -ERR。</div></div><div class="vcard"><div class="vc-t">事务处理</div><div class="vc-d">用 list 看列表、retr 取邮件、dele 标记删除。</div></div><div class="vcard"><div class="vc-t">更新</div><div class="vc-d">发 quit 后，服务器把标记删除的邮件真正删除。</div></div></div>
+<h3>IMAP 的特点</h3>
+<p>IMAP 是 POP3 的改进版，维护会话状态信息（文件夹名、邮件与文件夹的关联），支持在不同地方用不同计算机随时阅读，能只读取邮件的某一部分（如只看首部或多部分邮件的一段）。缺点是邮件若不复制到本机就一直存在服务器，需要经常连接。</p>
+<h3>MIME：让邮件能传多媒体</h3>
+<p>SMTP 只支持 7 位 ASCII，传不了二进制和非英文。MIME 多用途邮件扩展沿用 RFC 822 格式，加入消息体结构，定义非 ASCII 编码规则，可传输多媒体消息和二进制文件，但需要用户代理能解释。</p>
+<h3>两种内容传输编码</h3>
+<div class="vgrid"><div class="vcard"><div class="vc-t">Quoted-Printable</div><div class="vc-d">可打印 ASCII 不变，等号和超过 127 的字节用“=加两位十六进制”表示，适合含汉字的邮件。</div></div><div class="vcard"><div class="vc-t">Base64</div><div class="vc-d">把 24 位切成 4 个 6 位组，用 64 个字符（大小写字母、数字、+、/）表示，适合二进制。</div></div></div>
+<h3>MIME 内容类型</h3>
+<p>Content-Type 含内容类型和子类型，用斜杠分开。独立媒体类型有文本 text、图像 image、音频 audio、视频 video、应用 application 五类；复合类型有多重 multipart 和消息 message，其中 multipart 含混合、选择、并行、摘要等子类型。</p>
+</section>
+<section id="m8">
+<div class="modtag"><em>模块 8</em> FTP 与 TFTP</div>
+<h2>跨系统传文件：FTP 与简单的 TFTP</h2>
+<h3>FTP 解决什么问题</h3>
+<p>网络环境下复制文件很复杂：各计算机存储格式、目录结构、命名规则、存取命令、访问控制都不同。FTP 文件传输协议提供交互式访问，屏蔽各系统细节，适用于异构网络中任意计算机之间传文件，使用 TCP 可靠传输。</p>
+<h3>两个端口、两个连接</h3>
+<div class="vgrid"><div class="vcard"><div class="vc-t">控制连接</div><div class="vc-d">整个会话期间一直保持，工作在 TCP 21 端口，只传文件传输请求，不传文件。</div></div><div class="vcard"><div class="vc-t">数据连接</div><div class="vc-d">实际传输文件，工作在 TCP 20 端口（也可协商），传完即关闭。</div></div></div>
+<h3>工作过程与两种模式</h3>
+<p>服务器主进程打开 21 端口等待，客户用任意本地端口连接；请求到来时主进程启动从属进程处理，自己继续等待。数据连接有两种发起方式：</p>
+<div class="vs"><div class="vs-col l"><div class="vs-h">主动模式 PORT</div><ul><li>数据通道由服务器发起</li><li>服务器用 20 端口连客户端的端口</li></ul></div><div class="vs-col r"><div class="vs-h">被动模式 PASV</div><ul><li>数据通道由客户端发起</li><li>客户端去连服务器的数据端口</li></ul></div></div>
+<h3>FTP 特点</h3>
+<p>FTP 只提供文件传送基本服务，主要功能是减少或消除不同操作系统处理文件的不兼容性。服务器进程由主进程（接受新请求）和若干从属进程（处理单个请求）组成，可同时服务多个客户。</p>
+<h3>TFTP：很小的文件传输协议</h3>
+<div class="vgrid"><div class="vcard"><div class="vc-t">基于 UDP、C/S</div><div class="vc-d">用 C/S 方式和 UDP，需要自己的差错改正措施，端口 69。</div></div><div class="vcard"><div class="vc-t">功能简单</div><div class="vc-d">只支持文件传输，不支持交互，不能列目录、不做身份鉴别。</div></div><div class="vcard"><div class="vc-t">停止等待方式</div><div class="vc-d">每发一个文件块就等确认，确认指明块编号，超时重发。</div></div><div class="vcard"><div class="vc-t">512 字节定长块</div><div class="vc-d">每块 512 字节，从 1 编号，最后一块不满 512 表示结束。</div></div></div>
+<div class="note">若文件长度恰好是 512 的整数倍，传完后还要再发一个只含首部、无数据的 PDU 作为文件结束标志。</div>
+</section>
+<section id="m9">
+<div class="modtag"><em>模块 9</em> Web 与 URL、HTML</div>
+<h2>网页怎么打开：Web 结构、URL 与 HTML</h2>
+<h3>Web 应用的三部分</h3>
+<div class="vgrid"><div class="vcard"><div class="vc-t">Web 服务器</div><div class="vc-d">所有资源存储在服务器上。</div></div><div class="vcard"><div class="vc-t">浏览器</div><div class="vc-d">运行在客户机上，请求页面、解释并显示。</div></div><div class="vcard"><div class="vc-t">HTTP 协议</div><div class="vc-d">客户浏览网页资源通过超文本传输协议实现。</div></div></div>
+<h3>打开一个网页的过程</h3>
+<div class="flow"><div class="flow-item"><span class="fi-no">1</span><div class="fi-tx"><div class="fi-t">建连</div><div class="fi-d">客户机向 Web 服务器发起 TCP 连接。</div></div></div><div class="flow-item"><span class="fi-no">2</span><div class="fi-tx"><div class="fi-t">请求</div><div class="fi-d">浏览器发出 HTTP 请求，报文里含 URL 网址。</div></div></div><div class="flow-item"><span class="fi-no">3</span><div class="fi-tx"><div class="fi-t">响应</div><div class="fi-d">服务器按 URL 找到用 HTML 编写的资源返回。</div></div></div><div class="flow-item"><span class="fi-no">4</span><div class="fi-tx"><div class="fi-t">显示</div><div class="fi-d">浏览器解释 HTML，按一定格式显示。</div></div></div></div>
+<h3>URL：每个资源的唯一地址</h3>
+<p>URL 统一资源定位器即网址，互联网上每个资源都有唯一 URL。一般形式含协议类型、主机名（服务器）、端口、路径和文件名，例如 http://主机:8000/comics.php。常见协议有 http、https、ftp、file、mailto、rtsp 等。</p>
+<h3>浏览器的软件架构</h3>
+<div class="vgrid"><div class="vcard"><div class="vc-t">用户界面、引擎</div><div class="vc-d">地址栏、按钮、书签；引擎负责加载 URL 等操作。</div></div><div class="vcard"><div class="vc-t">渲染引擎</div><div class="vc-d">解析网页语法并渲染显示。</div></div><div class="vcard"><div class="vc-t">网络、JS 解析器</div><div class="vc-d">网络负责 HTTP 调用；JS 解析器执行 JavaScript。</div></div><div class="vcard"><div class="vc-t">数据存储</div><div class="vc-d">在硬盘保存 Cookie 等数据。</div></div></div>
+<h3>网站架构：CGI 是网页和数据库的桥梁</h3>
+<p>Web 服务器通过 HTTP 携带 HTML 超文本，把内容和显示格式推给浏览器。CGI（通用网关接口）是 HTML 网页与各种数据库系统之间的桥梁，也是动态网页的有效支持机制。CGI 程序从 Web 服务器拿到用户的访问请求，据此访问数据库，再把结果封装进 HTML 文档返回给 Web 服务器，最后由服务器返回浏览器。</p>
+<h3>网页对象与 HTML</h3>
+<p>网页对象分三类：静态对象（文本、图片等，用 HTML、XML 表达）、展现信息（字体颜色布局，用 CSS）、交互信息（注册登录，用 PHP/JSP 加数据库）。HTML 是超文本标记语言，把标签嵌入页面构成文档，后缀 .html 或 .htm 才会被浏览器解释，链接分远程链接和本地链接。</p>
+<h3>HTML 与 XML 的区别</h3>
+<div class="vs"><div class="vs-col l"><div class="vs-h">HTML</div><ul><li>标记固定，不可扩展</li><li>侧重信息的表现形式</li><li>语法不严格</li><li>数据与显示通常合在一起</li></ul></div><div class="vs-col r"><div class="vs-h">XML</div><ul><li>可自定义标记，是元标记语言</li><li>侧重结构化信息描述</li><li>语法严格，要求嵌套配对</li><li>数据与显示分离，结构清晰</li></ul></div></div>
+<h3>CSS 与 Web 文档分类</h3>
+<p>CSS 层叠样式表用于为 HTML 文档定义页面布局：HTML 管结构化内容，CSS 管格式化。Web 文档分静态文档（存放在服务器，浏览时内容不变）和动态文档（把创建工作移到浏览器端，返回程序副本在本地运行，可连续更新屏幕）。</p>
+<h3>AJAX：异步动态网页技术</h3>
+<div class="vgrid"><div class="vcard"><div class="vc-t">HTML+CSS</div><div class="vc-d">负责网页内容显示。</div></div><div class="vcard"><div class="vc-t">DOM、XML</div><div class="vc-d">DOM 是页面的树形 API；XML 用于交换数据。</div></div><div class="vcard"><div class="vc-t">JavaScript</div><div class="vc-d">把各功能组合协同，配合异步方式收发数据。</div></div></div>
+</section>
+<section id="m10">
+<div class="modtag"><em>模块 10</em> Web 安全与 HTTP</div>
+<h2>Cookie 与 HTTP 协议、代理服务器</h2>
+<h3>Web 访问安全</h3>
+<p>并非所有网页都对公众开放。服务器可限定客户端访问的 IP 地址空间，也可用“用户名-密码”认证。由于 HTTP 无状态，客户端每个请求都要携带认证信息：请求头含 authorization，若没有，服务器拒绝并在响应头含 WWW-Authenticate 要求登录。</p>
+<h3>Cookie：让无状态的 HTTP 记住你</h3>
+<p>HTTP 是无状态协议，服务器用 Cookie 保持用户状态。服务器在响应首部用 Set-Cookie 分配唯一 Cookie，浏览器保存后，后续请求都带上它。Cookie 文件由浏览器管理，内容只是字符串、不是可执行程序，容量约 4K。</p>
+<div class="vgrid"><div class="vcard"><div class="vc-t">Cookie 字段</div><div class="vc-d">含域、路径、内容（名字=值）、安全指示等。</div></div><div class="vcard"><div class="vc-t">便利的一面</div><div class="vc-d">个性化推荐、记录购物清单、标识登录用户。</div></div><div class="vcard"><div class="vc-t">隐私的一面</div><div class="vc-d">能跨站跟踪浏览痕迹、收集关键词，可能泄露隐私。</div></div></div>
+<h3>HTTP 协议基础</h3>
+<p>HTTP 超文本传输协议在传输层用 TCP，缺省端口 80，是无状态、面向事务的应用层协议，是万维网可靠交换各种多媒体文件的基础。版本有 HTTP/1.0、HTTP/1.1、HTTP/2，1.1 支持长连接和流水线，2.0 引入二进制格式、多路复用、头压缩和服务器推送。</p>
+<h3>持久连接与非持久连接</h3>
+<div class="vs"><div class="vs-col l"><div class="vs-h">非持久连接（1.0 默认）</div><ul><li>请求、响应后关闭 TCP 连接</li><li>每个对象都要重新建立连接</li><li>每次都经历 TCP 慢启动</li></ul></div><div class="vs-col r"><div class="vs-h">持久连接（1.1 默认）</div><ul><li>同一 TCP 连接上多次请求响应</li><li>支持流水线，按序响应</li><li>减少慢启动和往返时间</li></ul></div></div>
+<h3>HTTP 请求方法</h3>
+<div class="vgrid"><div class="vcard"><div class="vc-t">GET</div><div class="vc-d">请求读取 URL 标志的信息，最常用。</div></div><div class="vcard"><div class="vc-t">HEAD</div><div class="vc-d">只请求信息的首部。</div></div><div class="vcard"><div class="vc-t">POST</div><div class="vc-d">给服务器添加信息，如提交注释、表单。</div></div><div class="vcard"><div class="vc-t">PUT、DELETE</div><div class="vc-d">在 URL 下存储文档、删除指定资源。</div></div><div class="vcard"><div class="vc-t">其他</div><div class="vc-d">OPTION、TRACE、CONNECT 等。</div></div></div>
+<h3>响应状态码</h3>
+<div class="vgrid"><div class="vcard"><div class="vc-t">1xx、2xx</div><div class="vc-d">通知信息；2xx 成功，如 200 OK。</div></div><div class="vcard"><div class="vc-t">3xx</div><div class="vc-d">重定向，如 301 永久移动，需进一步行动。</div></div><div class="vcard"><div class="vc-t">4xx</div><div class="vc-d">客户差错，如 400 请求错误、404 找不到文档。</div></div><div class="vcard"><div class="vc-t">5xx</div><div class="vc-d">服务器差错，如 505 版本不支持。</div></div></div>
+<h3>代理服务器：万维网高速缓存</h3>
+<p>代理服务器又称 Web cache，代理浏览器向 URL 服务器发请求，把最近的请求和响应暂存在本地。相同请求再来时直接返回缓存，不必再访问互联网。工作流程是：浏览器先和缓存建立连接，缓存命中就直接返回；未命中则由缓存代表浏览器去源点服务器取，复制一份再返回。</p>
+<div class="vgrid"><div class="vcard"><div class="vc-t">减少时延</div><div class="vc-d">常用对象就近获取，不必走长路径。</div></div><div class="vcard"><div class="vc-t">节省带宽</div><div class="vc-d">校园网出口流量大幅下降。</div></div></div>
+</section>
+<section id="m11">
+<div class="modtag"><em>模块 11</em> 流媒体基础与编码</div>
+<h2>边下边播：流媒体概念与视频编码</h2>
+<h3>三类流媒体服务</h3>
+<div class="vgrid"><div class="vcard"><div class="vc-t">点播</div><div class="vc-d">提前录制好，边下载边播放，起始时延小于 10 秒，可拖动进度条。</div></div><div class="vcard"><div class="vc-t">直播</div><div class="vc-d">边录制边上传、边下载边播放，大规模直播往往有数秒时延。</div></div><div class="vcard"><div class="vc-t">实时交互</div><div class="vc-d">多方实时通信，时延小于 400 毫秒可接受，VR 需小于 25 毫秒。</div></div></div>
+<h3>流媒体的特性与挑战</h3>
+<p>连续媒体经压缩编码、打包后通过网络发送，接收方重组、解码、播放。它有端到端时延约束、时序性约束（必须按顺序连续播放）和一定容错性（丢部分包仍能完成基本功能）。挑战是在带宽有限、动态变化、有延迟抖动和丢失的“尽力服务”网络上，获得高清、低延迟、不卡顿的效果。</p>
+<h3>MPEG 视频压缩与三类帧</h3>
+<div class="vgrid"><div class="vcard"><div class="vc-t">I 帧 帧内编码</div><div class="vc-d">包含压缩的静止图片，用 JPEG 压缩，可独立解码。</div></div><div class="vcard"><div class="vc-t">P 帧 预测帧</div><div class="vc-d">与前一帧的逐块差值，消除跨帧冗余。</div></div><div class="vcard"><div class="vc-t">B 帧 双向帧</div><div class="vc-d">与前一帧和后一帧的逐块差值。</div></div></div>
+<p>一组连续的 IPB 画面叫图像组 GOP。没有 I 帧，P 帧和 B 帧就无法解码。I 帧必须周期性出现，直播中后加入的观众要收到 I 帧才能解码；某帧出错，后续依赖它的非 I 帧也无法解码。</p>
+<h3>流式存储与抖动</h3>
+<p>媒体播放器用元文件中的 URL 向媒体服务器请求音视频，边下载边解压边播放，用时间戳同步音视频。网络抖动会使分组到达速率不均，立即播放就卡顿，办法是在接收端先缓存、再以恒定速率播放，代价是增加时延。</p>
+<h3>客户端缓冲区</h3>
+<div class="vgrid"><div class="vcard"><div class="vc-t">低于低阈值</div><div class="vc-d">数据即将播完、容易卡顿，需要加速传输。</div></div><div class="vcard"><div class="vc-t">高于高阈值</div><div class="vc-d">播放时延增大、占空间，可以减慢传输。</div></div></div>
+</section>
+<section id="m12">
+<div class="modtag"><em>模块 12</em> 流媒体协议与自适应</div>
+<h2>RTSP、RTP、WebRTC 与 DASH 自适应</h2>
+<h3>用 TCP 还是 UDP</h3>
+<p>UDP 不可靠但效率高、更适合实时应用，却要自己实现流控，还可能被防火墙丢弃；TCP 畅通无阻但有重传时延。实际系统往往先尝试 UDP，失败再转 TCP。</p>
+<h3>RTSP：播放控制协议</h3>
+<p>RTSP 本身不传送数据，只控制播放，如暂停、继续、前进、后退，又称“互联网录像机遥控协议”。它是有状态协议，记录初始化、播放、暂停等状态，控制分组可在 TCP 或 UDP 上传送，不规定压缩和封装方案。典型命令有 PLAY、TEARDOWN。</p>
+<h3>RTP 与 RTCP</h3>
+<div class="vgrid"><div class="vcard"><div class="vc-t">RTP 实时传输协议</div><div class="vc-d">为实时应用提供端到端传输，但不保证服务质量，是只含共同功能的协议框架。</div></div><div class="vcard"><div class="vc-t">RTCP 控制协议</div><div class="vc-d">与 RTP 配合，用 UDP 周期发送，负责质量监视反馈、媒体同步、成员标识。</div></div></div>
+<h3>WebRTC：浏览器点对点实时通信</h3>
+<p>WebRTC 由 Google 发起，建立浏览器之间的点对点连接传输音视频，核心基于 UDP。它用 SRTP 封装媒体，RTCPeerConnection 维护连接，RTCDataChannel 传任意二进制，DTLS 加密（UDP 版 TLS），并用 ICE、STUN、TURN 做内网穿透、应对 NAT。</p>
+<h3>动态自适应：码率要匹配带宽</h3>
+<p>码率高于可用带宽会卡顿，低于带宽则画质差、浪费带宽，而带宽又在不断变化。DASH 动态自适应流媒体把完整视频拆成固定时长（2–10 秒）的片段，每段提供不同码率，客户端根据网络条件和缓冲大小，逐段自适应选择码率。</p>
+<h3>ABR 与 SVC</h3>
+<div class="vgrid"><div class="vcard"><div class="vc-t">ABR 自适应码率</div><div class="vc-d">分基于吞吐量和基于缓冲两类算法，下载卡顿可放弃当前请求改下低码率块。</div></div><div class="vcard"><div class="vc-t">SVC 可扩展编码</div><div class="vc-d">分基础层和增强层，带宽不足只传基础层防卡顿，带宽充足再传增强层提质量。</div></div></div>
+<div class="note">由于 IBP 帧互相不独立，ABR 调节往往以 GOP 为单位，难以做到逐帧实时调节。</div>
+</section>
+<section id="m13">
+<div class="modtag"><em>模块 13</em> CDN 与 P2P</div>
+<h2>让内容离用户更近：CDN 与 P2P</h2>
+<h3>为什么需要 CDN</h3>
+<p>互联网流量大部分已变成视频流量。若由单个大型服务器统一服务数百万人，会有单点故障、网络拥塞、远程用户长路径三大问题。CDN 内容分发网络靠部署在各地的边缘服务器，通过负载均衡、内容分发和调度，让用户就近获取内容。</p>
+<h3>CDN 的优点与工作方式</h3>
+<div class="vgrid"><div class="vcard"><div class="vc-t">降低时延、避免拥塞</div><div class="vc-d">用户就近访问边缘服务器。</div></div><div class="vcard"><div class="vc-t">防过载、抗攻击</div><div class="vc-d">避免原始服务器过载，能防 DDoS。</div></div><div class="vcard"><div class="vc-t">可扩展、对用户透明</div><div class="vc-d">分布式架构，用户无需感知。</div></div></div>
+<p>调度时浏览器向 DNS 发请求，DNS 根据 CNAME 别名向 GSLB 全局负载均衡查询，GSLB 返回性能最好（通常最近）的 CDN 结点地址，浏览器直接访问该边缘服务器。此外还要解决静态资源如何缓存到结点、如何防盗链等问题。</p>
+<h3>P2P：把资源组成一个池</h3>
+<p>P2P 对等网络是一种文件共享网络，把多台计算机的资源聚成一个池形成内容分发系统，属于覆盖层网络范畴，通常没有中心控制点。典型应用包括文件共享、流媒体直播点播、分布式科学计算、IP 语音、网络游戏、区块链等。</p>
+<h3>集中式目录与 BitTorrent</h3>
+<div class="vgrid"><div class="vcard"><div class="vc-t">集中式目录</div><div class="vc-d">所有文件索引集中存目录服务器，用户查询后知道从谁那里下载，并及时上报自己的文件。</div></div><div class="vcard"><div class="vc-t">BitTorrent</div><div class="vc-d">文件切成 256KB 的块，参与交换文件块的节点叫 torrent（种子），节点通过 tracker 跟踪器获取同伴列表，彼此交换块，边下载边上传。</div></div></div>
+<p>BitTorrent 中节点交换各自拥有的块清单，优先下载罕见块，倾向匹配速率相当的节点，贡献越多回报越大，节点可动态加入退出。</p>
+<h3>分布式哈希表 DHT</h3>
+<p>DHT 是完全分布式索引，可扩展到大量实体，无需服务器也能找到对等方。Kademlia 用于 BitTorrent：用哈希函数把 IP 转成 160 位节点标识符并排序，关键字也由哈希产生，靠 successor 后继函数定位，每个节点只需维护少量路径。</p>
+</section>
 <section id="endmap">
-  <h2>最后：把整张知识地图收进脑子里</h2>
-  <div class="card">
-    <p style="margin-bottom:8px"><strong>模式与端口</strong>：C/S（服务器一直等、客户主动发）/ B/S（客户端是浏览器）/ P2P（对等互传）；服务器可循环（UDP）或并发（TCP 主进程＋从属进程）。</p>
-    <p style="margin-bottom:8px"><strong>DNS</strong>：域名→IP 的分布式数据库；层次命名树（根→顶级域→二级→…），四类服务器（根/TLD/权限/本地）；主机→本地用递归、本地→根用迭代，UDP 端口 53；报文＝首部(标识/标志/计数)＋问题＋资源记录；RR 类型 A/AAAA/CNAME/NS/MX/PTR/SOA；缓存靠 TTL。</p>
-    <p style="margin-bottom:8px"><strong>电子邮件</strong>：用户代理＋邮件服务器＋协议；信封(MAIL FROM/RCPT TO)＋内容(首部/空行/主体)；<strong>SMTP 端口25</strong> 送信（连接建立/传送/释放，命令 HELO/MAIL/RCPT/DATA/QUIT，应答 2xx/3xx/4xx/5xx）；<strong>POP3 端口110</strong> 下载、<strong>IMAP 端口143</strong> 服务器上管理；<strong>MIME</strong> 用 Quoted-Printable/Base64 编码多媒体。</p>
-    <p style="margin-bottom:8px"><strong>FTP/TFTP</strong>：FTP 两条 TCP 连接——控制连接 21 端口全程保持、数据连接 20 端口传完即关；主动 PORT/被动 PASV；RETR=get、STOR=put；TFTP 用 UDP 69 端口、512 字节块、停止等待。</p>
-    <p style="margin-bottom:8px"><strong>WWW/HTTP</strong>：URL＝协议://主机:端口/路径；HTTP 跑 TCP 80、无状态、面向事务；1.0 非持久、1.1 持久＋流水线；报文＝开始行＋首部行＋实体主体；方法 GET/POST/PUT/DELETE…；状态码 2xx 成功/3xx 重定向/4xx 客户错/5xx 服务器错（200/301/400/404/505）；Cookie 维持状态，代理/Web 缓存就近服务。</p>
-    <p style="margin-bottom:0"><strong>流媒体与分发</strong>：MPEG 用 I/P/B 帧、GOP 里周期插 I 帧；RTSP 只控播放不传数据、有状态，RTP 传实时数据、RTCP 管 QoS 同步，WebRTC 浏览器 P2P 通话；DASH/ABR 自适应码率、SVC 分层；CDN 边缘节点＋GSLB/CNAME 就近引流，P2P 覆盖网络、BitTorrent 分块(256KB)、DHT(Kademlia 160 位) 去中心化查找。</p>
-  </div>
+<h2>把应用层这一层装进脑子</h2>
+<h3>一条线串起应用层</h3>
+<p>OSI 的会话层、表示层、应用层在 TCP/IP 中统称应用层。互联网服务的模式分两类：客户/服务器模型和 P2P 模型。</p>
+<div class="vgrid"><div class="vcard"><div class="vc-t">DNS 与邮件、FTP</div><div class="vc-d">DNS 把域名翻译成 IP；邮件系统含用户代理、邮件服务器和传输协议；FTP 用 21 控制、20 数据两个端口，TFTP 则基于 UDP。</div></div><div class="vcard"><div class="vc-t">Web 与流媒体</div><div class="vc-d">Web 由服务器、浏览器、HTTP 组成，资源都有唯一 URL；流媒体分顺序和实时两类，实时协议有 RTSP、RTP、RTCP。</div></div><div class="vcard"><div class="vc-t">CDN 与 P2P</div><div class="vc-d">CDN 靠边缘服务器让用户就近获取；P2P 把资源组成池、每个客户都参与分发，分非结构化和结构化两类。</div></div></div>
+<div class="note">记住一条主线：下面几层解决“怎么传”，应用层解决“传什么、给谁用”；从域名、邮件、网页到视频和内容分发，都是这一层的具体应用。</div>
 </section>
-<footer><p>本资料基于课程课件整理，仅供学习交流使用，具体教学要求以任课教师通知为准。</p></footer>
+<footer><p>本资料基于课程课件《计算机网络》整理，仅供学习交流使用，具体教学要求以任课教师通知为准。</p></footer>
 </div>
 <button class="topbtn" id="topBtn" onclick="window.scrollTo({top:0})">↑</button>
 </div>
 </div>
 <script>
-// tabs
-document.querySelectorAll('.tabs').forEach(function(g){
-  g.querySelectorAll('.tabbtn').forEach(function(b){
-    b.addEventListener('click',function(){
-      g.querySelectorAll('.tabbtn').forEach(function(x){x.classList.remove('on')});
-      g.querySelectorAll('.tabpanel').forEach(function(x){x.classList.remove('on')});
-      b.classList.add('on');
-      g.querySelector('#'+b.dataset.t).classList.add('on');
-    });
-  });
-});
-// 通用分步演示
-function createStepper(id,steps){
-  var cur=0,box=document.getElementById(id);
-  var dots=box.querySelector('.stepdots'),body=box.querySelector('.stepbody'),
-      prev=box.querySelector('.prev'),next=box.querySelector('.next');
-  steps.forEach(function(_,i){
-    if(i>0){var l=document.createElement('span');l.className='stepline';dots.appendChild(l);}
-    var d=document.createElement('span');d.className='stepdot';d.textContent=i+1;dots.appendChild(d);
-  });
-  function render(){
-    var ds=dots.querySelectorAll('.stepdot');
-    ds.forEach(function(d,i){d.classList.toggle('on',i<=cur)});
-    body.innerHTML='<div class="st">'+steps[cur].t+'</div>'+steps[cur].c;
-    prev.disabled=cur===0;
-    next.textContent=cur===steps.length-1?'已完成':'下一步';
-    next.classList.toggle('o',cur<steps.length-1);
-  }
-  prev.addEventListener('click',function(){if(cur>0){cur--;render();}});
-  next.addEventListener('click',function(){if(cur<steps.length-1){cur++;render();}});
-  render();
-}
-// ===== stepper 调用 =====
-// DNS 解析分步演示（查 www.jlu.edu.cn → 202.198.16.80）
-createStepper('st-dns',[
-  {t:'① 客户机问本地域名服务器（递归）',c:'你在浏览器输入 www.jlu.edu.cn。主机先把查询发给最近的本地域名服务器。这次用的是<strong>递归查询</strong>："我不管你怎么查，帮我查到到底、直接告诉我结果。"本地服务器这下揽下了活儿。'},
-  {t:'② 本地服务器问根服务器（迭代）',c:'本地服务器自己不知道答案，就去问根域名服务器。根不知道具体 IP，但它管着 .cn 这个顶级域，于是回答："我不知道，但你去找 .cn 顶级域服务器，地址是……"——这就是<strong>迭代查询</strong>：给个下一步，不帮你跑完。'},
-  {t:'③ 本地服务器问 .cn 顶级域服务器',c:'本地服务器按根给的地址，去问 .cn 服务器。.cn 说："这个归 .edu.cn 管，你去找它，地址是……" 又一次迭代，每次只往下指一层。'},
-  {t:'④ 本地服务器问 .edu.cn 权限服务器',c:'接着问 .edu.cn 服务器。它知道 jlu.edu.cn 这个域由哪台权限服务器管，再把你引到 <strong>www.jlu.edu.cn 的权限服务器</strong>。'},
-  {t:'⑤ 拿到 IP：202.198.16.80',c:'终于到了真正记录这台主机的权限服务器，它返回 IP <strong>202.198.16.80</strong>。本地服务器把这个结果记进自己的高速缓存（按 TTL 存放），再返回给你的主机。下次再查同一个域名，直接命中缓存、不用再走这一大圈。'},
-  {t:'⑥ 主机用 IP 发 HTTP 请求',c:'你手里终于有了 IP，浏览器这才向 202.198.16.80 建立 TCP 连接、发 HTTP 请求，网页开始加载。整个 DNS 过程走 UDP、端口 53。'}
-]);
-// SMTP 三阶段对话分步
-createStepper('st-smtp',[
-  {t:'阶段一：连接建立（握手）',c:'发件方邮件服务器（SMTP 客户）向收件方 25 端口发起 TCP 连接。服务器先打招呼 "220 Service Ready"；客户发 "HELO" 自我介绍，服务器回 "250 OK"。连接建立阶段结束。'},
-  {t:'阶段二：MAIL FROM —— 谁寄的',c:'客户发 "MAIL FROM: Ling@jlu.edu.cn" 说明发件人地址，为邮件标识提供源路径；服务器回 "250 OK"。这是信封上的"寄件人"。'},
-  {t:'阶段二：RCPT TO —— 寄给谁',c:'客户发 "RCPT TO: Wang@abc.com" 指明收件人（信封上的"收件人"），服务器回 "250 OK"。若一封信寄给多人，就发多个 RCPT TO。'},
-  {t:'阶段二：DATA —— 开始写信封里的内容',c:'客户发 "DATA" 表示接下来要传邮件内容了。服务器回 "354 Start mail input; end with <CRLF>.<CRLF>"——意思是：开始吧，用一个单独的 "." 行表示信写完了。'},
-  {t:'阶段二：发完正文，以 "." 结束',c:'客户依次发出邮件首部（From/To/Date/Subject…）、空行、正文，最后单独发一行 "."。服务器收到这个结束符后，把邮件存进收件人邮箱，回 "250 OK"。一封邮件传送完成。'},
-  {t:'阶段三：连接释放',c:'客户发 "QUIT" 请求结束，服务器回 "221 Service closed"，关闭这条 TCP 连接。三个阶段——连接建立、邮件传送、连接释放——全部走完。'}
-]);
-// back to top
 var tb=document.getElementById('topBtn');
 window.addEventListener('scroll',function(){tb.style.display=window.scrollY>500?'block':'none';});
 document.querySelector('.side').addEventListener('click',function(e){
   if(e.target.tagName==='A'&&window.innerWidth<=900)this.classList.remove('open');
 });
+(function(){
+  var input=document.getElementById('searchInput'),
+      overlay=document.getElementById('searchOverlay'),
+      results=document.getElementById('srResults'),
+      count=document.getElementById('srCount'),
+      closeBtn=document.getElementById('srClose');
+  var SEL='h2,h3,h4,p,li,.note,.warn,.story .t,.fseg,.pill,.vcard,.flow-item,.vflow-item,.tree-leaf,.tl-item,.fbox,.kv-row';
+  var idx=[];
+  document.querySelectorAll(SEL).forEach(function(el){
+    var sec=el.closest('section'),ctx='';
+    if(sec){var h=sec.querySelector('h2');if(h)ctx=h.textContent.trim();}
+    var txt=el.textContent.trim().replace(/\s+/g,' ');
+    if(txt)idx.push({el:el,txt:txt,ctx:ctx});
+  });
+  function esc(s){return s.replace(/[&<>"]/g,function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function openOv(){overlay.classList.add('open');}
+  function closeOv(){overlay.classList.remove('open');}
+  function run(){
+    var q=input.value.trim();
+    if(!q){closeOv();return;}
+    var terms=q.toLowerCase().split(/\s+/).filter(Boolean),hits=[];
+    idx.forEach(function(it){
+      var low=it.txt.toLowerCase();
+      if(terms.every(function(t){return low.indexOf(t)>=0;}))hits.push(it);
+    });
+    var MAX=50;
+    count.textContent='共 '+hits.length+' 条结果'+(hits.length>MAX?'（显示前 '+MAX+' 条）':'');
+    if(!hits.length){
+      results.innerHTML='<div class="sr-empty">没有找到包含“'+esc(q)+'”的内容，换个关键词试试</div>';
+    }else{
+      results.innerHTML='';
+      hits.slice(0,MAX).forEach(function(it){
+        var b=document.createElement('button');b.className='sr-item';
+        var low=it.txt.toLowerCase(),pos=low.indexOf(terms[0]),start=Math.max(0,pos-40);
+        var snip=it.txt.slice(start,start+90);if(start>0)snip='…'+snip;
+        var safe=esc(snip);
+        terms.forEach(function(t){
+          safe=safe.replace(new RegExp('('+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi'),'<mark>$1</mark>');
+        });
+        b.innerHTML='<div class="sr-ctx">'+esc(it.ctx)+'</div><div class="sr-text">'+safe+'</div>';
+        b.addEventListener('click',function(){
+          closeOv();
+          document.querySelector('.side').classList.remove('open');
+          it.el.scrollIntoView({behavior:'smooth',block:'center'});
+          it.el.classList.remove('search-hit');void it.el.offsetWidth;
+          it.el.classList.add('search-hit');
+          setTimeout(function(){it.el.classList.remove('search-hit');},2300);
+        });
+        results.appendChild(b);
+      });
+    }
+    openOv();
+  }
+  input.addEventListener('input',run);
+  input.addEventListener('focus',function(){if(input.value.trim())run();});
+  input.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){input.value='';closeOv();input.blur();}
+  });
+  closeBtn.addEventListener('click',closeOv);
+  overlay.querySelector('.sr-mask').addEventListener('click',closeOv);
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&overlay.classList.contains('open'))closeOv();
+  });
+})();
 </script>
 </body>
 </html>
